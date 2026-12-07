@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>홈페이지 제작 · 젠트라비즈니스파트너스</title>
+<meta name="description" content="회사·매장 홈페이지를 3~7일 안에. 서버·호스팅비 월 0원, 도메인 값만 연 2만 원대. 도메인 등록과 회사 메일 수신 세팅까지 한 번에. 25년 회사를 운영해 온 대표가 직접 기획합니다.">
+<meta property="og:title" content="회사 홈페이지, 월 호스팅비 0원으로 · 젠트라비즈니스파트너스">
+<meta property="og:description" content="25년 경영자 눈높이로 기획하고 AI로 빠르게 만듭니다. 도메인·회사 메일 수신 세팅 포함, 초안 먼저.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14201B">
+<script>document.documentElement.className += ' js';</script>
+<style>
+  :root{
+    --ink:#14201B;
+    --ink-soft:#3C4A42;
+    --muted:#6B766E;
+    --paper:#F7F4ED;
+    --paper-2:#FBF9F4;
+    --line:#DFD8C8;
+    --line-soft:#EAE4D6;
+    --gold:#9C7A3C;
+    --gold-soft:#C6A568;
+    --green:#16241D;
+    --serif:'Nanum Myeongjo','Noto Serif KR','Apple SD Gothic Neo',serif;
+    --sans:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    --wrap:1120px;
+    --pad:clamp(20px,5vw,48px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.72;
+    font-size:17px;
+    letter-spacing:-0.01em;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:#E8DCC0}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+  .serif{font-family:var(--serif)}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,244,237,.92);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+  .brand{display:flex;align-items:baseline;gap:12px;min-width:0}
+  .brand b{font-family:var(--serif);font-size:18px;letter-spacing:.18em;font-weight:700}
+  .brand span{font-size:12px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+  nav{display:flex;align-items:center;gap:26px}
+  nav a{font-size:14.5px;color:var(--ink-soft);letter-spacing:.02em}
+  nav a:hover{color:var(--gold)}
+  .nav-tel{
+    border:1px solid var(--gold);color:var(--gold);
+    padding:9px 16px;border-radius:2px;font-size:14px;letter-spacing:.02em;
+    white-space:nowrap;
+  }
+  .nav-tel:hover{background:var(--gold);color:#fff}
+  @media (max-width:860px){
+    nav .menu{display:none}
+    .brand span{display:none}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(52px,9vw,96px) 0 clamp(44px,7vw,72px);position:relative;overflow:hidden}
+  .hero:after{
+    content:"";position:absolute;right:-10%;top:-20%;width:60vw;height:60vw;max-width:620px;max-height:620px;
+    background:radial-gradient(circle at 50% 50%, rgba(198,165,104,.16), rgba(198,165,104,0) 68%);
+    pointer-events:none;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:12.5px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase;margin-bottom:26px;
+  }
+  .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold-soft)}
+  h1{
+    font-family:var(--serif);
+    font-size:clamp(34px,5.6vw,58px);
+    line-height:1.28;
+    letter-spacing:-0.02em;
+    font-weight:700;
+    margin-bottom:22px;
+  }
+  h1 em{font-style:normal;color:var(--gold)}
+  .lede{font-size:clamp(16px,2.1vw,19px);color:var(--ink-soft);max-width:640px;margin-bottom:34px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:15px 26px;border-radius:2px;font-size:15.5px;letter-spacing:.01em;
+    border:1px solid transparent;transition:.18s ease;
+  }
+  .btn-primary{background:var(--green);color:#F7F4ED}
+  .btn-primary:hover{background:#22362B;transform:translateY(-1px)}
+  .btn-ghost{border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .facts{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:var(--line-soft);
+  }
+  .facts div{background:var(--paper);padding:20px 18px}
+  .facts dt{font-size:12px;letter-spacing:.14em;color:var(--muted);margin-bottom:6px}
+  .facts dd{font-family:var(--serif);font-size:clamp(16px,2vw,20px);font-weight:700}
+  @media (max-width:640px){
+    .facts{grid-template-columns:1fr}
+    .facts div{padding:16px 4px}
+    .facts div+div{border-top:1px solid var(--line-soft)}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(52px,8vw,88px) 0}
+  .sec-head{margin-bottom:clamp(28px,4vw,44px);max-width:720px}
+  .sec-head .kicker{font-size:12.5px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+  h2{font-family:var(--serif);font-size:clamp(26px,3.6vw,36px);line-height:1.35;letter-spacing:-0.02em;font-weight:700}
+  .sec-head p{margin-top:14px;color:var(--ink-soft);font-size:16.5px}
+
+  /* cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:860px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:var(--paper-2);border:1px solid var(--line-soft);
+    padding:28px 26px;border-radius:3px;
+  }
+  .card h3{font-family:var(--serif);font-size:19px;margin-bottom:10px;letter-spacing:-0.01em}
+  .card p{font-size:15.5px;color:var(--ink-soft)}
+  .card .num{font-family:var(--serif);font-size:13px;color:var(--gold-soft);letter-spacing:.2em;margin-bottom:14px;display:block}
+
+  /* portfolio */
+  .port{background:var(--green);color:#EFEAE0;padding:clamp(40px,6vw,68px) 0}
+  .port .kicker{color:var(--gold-soft)}
+  .port h2{color:#F7F4ED}
+  .port .sec-head p{color:#C9D2C9}
+  .port-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(20px,3vw,40px);align-items:center}
+  @media (max-width:860px){.port-grid{grid-template-columns:1fr}}
+  .shot{
+    border:1px solid rgba(198,165,104,.35);
+    background:#0A1510;
+    box-shadow:0 24px 60px rgba(0,0,0,.35);
+    overflow:hidden;border-radius:3px;
+  }
+  .shot img{display:block;width:100%;height:auto}
+  .port-meta dt{font-size:12px;letter-spacing:.18em;color:var(--gold-soft);margin-bottom:4px;text-transform:uppercase}
+  .port-meta dd{font-size:15.5px;color:#DCE3DA;margin-bottom:20px}
+  .port-link{
+    display:inline-flex;align-items:center;gap:8px;
+    border-bottom:1px solid var(--gold-soft);padding-bottom:4px;color:var(--gold-soft);font-size:14.5px;
+  }
+
+  /* pricing */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  @media (max-width:960px){.plans{grid-template-columns:1fr}}
+  .plan{
+    display:flex;flex-direction:column;
+    background:var(--paper-2);border:1px solid var(--line);border-radius:3px;padding:30px 26px 26px;
+    position:relative;
+  }
+  .plan.best{background:#FCFAF3;border-color:var(--gold);box-shadow:0 18px 40px rgba(120,96,48,.10)}
+  .plan .badge{
+    position:absolute;top:-1px;right:22px;transform:translateY(-50%);
+    background:var(--gold);color:#fff;font-size:11.5px;letter-spacing:.12em;padding:5px 12px;border-radius:2px;
+  }
+  .plan .name{font-family:var(--serif);font-size:15px;letter-spacing:.12em;color:var(--gold);margin-bottom:8px}
+  .plan .tier{font-family:var(--serif);font-size:23px;font-weight:700;margin-bottom:16px}
+  .price{display:flex;align-items:baseline;gap:6px;margin-bottom:6px}
+  .price strong{font-family:var(--serif);font-size:clamp(28px,3.4vw,34px);letter-spacing:-0.02em}
+  .price span{font-size:14px;color:var(--muted)}
+  .plan .note{font-size:13.5px;color:var(--muted);margin-bottom:20px;min-height:20px}
+  .plan ul{list-style:none;font-size:15px;color:var(--ink-soft);display:grid;gap:9px;margin-bottom:24px}
+  .plan li{display:flex;gap:9px;line-height:1.55}
+  .plan li:before{content:"";flex:0 0 auto;width:5px;height:5px;margin-top:9px;background:var(--gold-soft);border-radius:50%}
+  .plan .who{margin-top:auto;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line-soft);padding-top:16px}
+  .options{
+    margin-top:22px;border:1px solid var(--line-soft);background:var(--paper-2);border-radius:3px;
+    padding:20px 24px;display:grid;grid-template-columns:repeat(2,1fr);gap:6px 32px;font-size:14.5px;color:var(--ink-soft)
+  }
+  @media (max-width:720px){.options{grid-template-columns:1fr}}
+  .options b{color:var(--ink);font-weight:600}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  @media (max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.steps{grid-template-columns:1fr}}
+  .step{position:relative;padding-top:26px;border-top:1px solid var(--line)}
+  .step:before{
+    counter-increment:s;content:"0" counter(s);
+    position:absolute;top:-13px;left:0;background:var(--paper);
+    padding-right:10px;font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.16em;
+  }
+  .step h3{font-size:16px;margin-bottom:6px;font-weight:600}
+  .step p{font-size:14.5px;color:var(--muted);line-height:1.6}
+
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  @media (max-width:860px){.why{grid-template-columns:1fr}}
+  .why-item h3{font-family:var(--serif);font-size:20px;margin-bottom:10px}
+  .why-item .tag{font-size:12px;letter-spacing:.16em;color:var(--gold);margin-bottom:10px;display:block}
+  .why-item p{font-size:15.5px;color:var(--ink-soft)}
+
+  /* faq */
+  .faq{max-width:820px}
+  details{border-bottom:1px solid var(--line-soft);padding:20px 0}
+  summary{
+    cursor:pointer;list-style:none;font-size:16.5px;font-weight:600;
+    display:flex;justify-content:space-between;gap:16px;align-items:flex-start;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";flex:0 0 auto;color:var(--gold);font-size:20px;line-height:1.2;font-weight:400}
+  details[open] summary:after{content:"–"}
+  details p{margin-top:12px;font-size:15.5px;color:var(--ink-soft)}
+
+  /* contact */
+  .contact{background:var(--green);color:#EFEAE0;text-align:center;padding:clamp(56px,9vw,96px) 0}
+  .contact .kicker{color:var(--gold-soft);font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:18px}
+  .contact h2{color:#F7F4ED;margin-bottom:16px}
+  .contact p{color:#C9D2C9;font-size:16.5px;max-width:560px;margin:0 auto 34px}
+  .contact .lines{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .contact .big{font-family:var(--serif);font-size:clamp(22px,3vw,28px);letter-spacing:.02em}
+  .contact a.btn-primary{background:#F0E8D6;color:#1B2A22}
+  .contact a.btn-primary:hover{background:#fff}
+  .contact a.btn-ghost{border-color:rgba(198,165,104,.5);color:#EFEAE0}
+  .contact a.btn-ghost:hover{background:rgba(198,165,104,.12);color:#fff}
+  .avail{margin-top:26px;font-size:13.5px;color:#93A196;letter-spacing:.02em}
+
+  footer{padding:34px 0;border-top:1px solid var(--line-soft);font-size:13px;color:var(--muted)}
+  footer .row{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+  footer b{font-family:var(--serif);letter-spacing:.16em;color:var(--ink-soft);font-weight:700}
+
+  /* 콘텐츠는 스크립트가 없어도 항상 보이게 두고, 스크립트가 있을 때만 부드럽게 나타납니다 */
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.on{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .js .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <b>XENTRA</b>
+      <span>Business Partners · Homepage Studio</span>
+    </div>
+    <nav>
+      <a class="menu" href="#why">이런 분께</a>
+      <a class="menu" href="#work">제작 사례</a>
+      <a class="menu" href="#plans">패키지</a>
+      <a class="menu" href="#faq">자주 묻는 질문</a>
+      <a class="nav-tel" href="tel:01085282436">010-8528-2436</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Homepage Production</p>
+    <h1 class="reveal">회사 홈페이지,<br><em>월 호스팅비 0원</em>으로.</h1>
+    <p class="lede reveal">
+      25년 회사를 운영해 온 대표가 직접 기획합니다. AI로 빠르게 만들고,
+      도메인 등록과 회사 메일 수신 세팅까지 한 번에 끝냅니다.
+      <strong>초안을 먼저 보여 드리고, 마음에 드실 때 진행하시면 됩니다.</strong>
+    </p>
+    <div class="cta-row reveal">
+      <a class="btn btn-primary" href="tel:01085282436">전화로 상담하기</a>
+      <a class="btn btn-ghost" href="#work">제작 사례 보기</a>
+    </div>
+
+    <dl class="facts reveal">
+      <div>
+        <dt>MONTHLY HOSTING</dt>
+        <dd>월 0원</dd>
+      </div>
+      <div>
+        <dt>DELIVERY</dt>
+        <dd>3~7일</dd>
+      </div>
+      <div>
+        <dt>INCLUDED</dt>
+        <dd>도메인 · 회사 메일</dd>
+      </div>
+    </dl>
+  </div>
+</div>
+
+<!-- ================= WHY ================= -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Who it's for</p>
+      <h2>이런 분께 필요합니다</h2>
+      <p>홈페이지가 없어서, 혹은 오래돼서 손님을 놓치고 있는 경우가 생각보다 많습니다.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <span class="num">01</span>
+        <h3>검색해도 안 나오는 회사</h3>
+        <p>간판과 명함은 있는데, 이름을 검색하면 아무것도 없습니다. 요즘 손님은 만나기 전에 먼저 검색합니다.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">02</span>
+        <h3>10년 전 사이트 그대로</h3>
+        <p>휴대폰에서는 글자가 깨지고 사진이 밀립니다. 그 화면을 보고 상담 전화를 걸 사람은 많지 않습니다.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">03</span>
+        <h3>견적이 부담스러웠던 곳</h3>
+        <p>기능도 필요 없는데 수백만 원 견적을 받으셨다면, 필요한 것만 담아 다시 견적을 내 드립니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="port" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Portfolio</p>
+      <h2>직접 만들어 지금 운영 중인 사이트</h2>
+      <p>말보다 실제로 돌아가는 사이트가 정직합니다. 첫 화면부터 직접 기획하고 만들었습니다.</p>
+    </div>
+
+    <div class="port-grid">
+      <a class="shot reveal" href="https://rotcwatch.com" target="_blank" rel="noopener">
+        <img src="assets/rotcwatch-portfolio.jpg" alt="R-Watch 공식 홈페이지 첫 화면" loading="lazy">
+      </a>
+      <div class="port-meta reveal">
+        <dl>
+          <dt>Project</dt>
+          <dd>R-Watch · 대한민국 ROTC 공식 시계<br><span style="color:#93A196;font-size:14px">(주)SWC(구 삼성시계)</span></dd>
+          <dt>Scope</dt>
+          <dd>기획 · 디자인 · 제작 · 도메인 연결 · 회사 메일 수신 · HTTPS</dd>
+          <dt>Note</dt>
+          <dd>5개 메뉴 브랜드 사이트. 유료 호스팅 없이 운영 중이며, 도메인 외 월 비용이 없습니다.</dd>
+        </dl>
+        <a class="port-link" href="https://rotcwatch.com" target="_blank" rel="noopener">rotcwatch.com 방문하기 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PLANS ================= -->
+<section id="plans">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Packages</p>
+      <h2>필요한 만큼만, 세 가지로</h2>
+      <p>가격은 부가세 포함입니다. 도메인 값(연 2만 원 안팎)만 실비로 따로 들어갑니다.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan reveal">
+        <p class="name">LIGHT</p>
+        <h3 class="tier">명함형 원페이지</h3>
+        <div class="price"><strong>290,000</strong><span>원</span></div>
+        <p class="note">2~3일 · 수정 1회</p>
+        <ul>
+          <li>첫 화면 + 회사 소개 · 제품 · 연락처</li>
+          <li>휴대폰·PC 반응형</li>
+          <li>전화·메일 문의 버튼</li>
+          <li>소스 파일과 수정 안내 제공</li>
+        </ul>
+        <p class="who">개인사업자 · 소규모 매장 · 명함 대용</p>
+      </article>
+
+      <article class="plan best reveal">
+        <span class="badge">가장 많이 선택</span>
+        <p class="name">STANDARD</p>
+        <h3 class="tier">회사 소개형</h3>
+        <div class="price"><strong>690,000</strong><span>원</span></div>
+        <p class="note">5~7일 · 수정 2회</p>
+        <ul>
+          <li>라이트의 모든 것 + 브랜드 톤 정리</li>
+          <li>제품·서비스 상세 · 실적 · FAQ 섹션</li>
+          <li><b>도메인 등록과 연결 포함</b></li>
+          <li><b>회사 메일 주소 수신 세팅 포함</b></li>
+          <li>검색엔진 등록 · 카톡 공유 미리보기</li>
+        </ul>
+        <p class="who">영업 현장에서 홈페이지 주소를 묻는 회사</p>
+      </article>
+
+      <article class="plan reveal">
+        <p class="name">PREMIUM</p>
+        <h3 class="tier">브랜드 사이트</h3>
+        <div class="price"><strong>1,490,000</strong><span>원부터</span></div>
+        <p class="note">10~14일 · 수정 4회</p>
+        <ul>
+          <li>스탠다드 + 하위 페이지 5쪽 이내</li>
+          <li>영문 또는 중문 페이지</li>
+          <li>오시는 길 · 문의 폼 · 갤러리</li>
+          <li>오픈 후 6개월 수정 4회</li>
+          <li>메일 주소 3개까지 세팅</li>
+        </ul>
+        <p class="who">수출 · B2B 견적 · 브랜드 이미지를 세우는 회사</p>
+      </article>
+    </div>
+
+    <div class="options reveal">
+      <div><b>페이지 추가</b> · 1쪽 80,000원</div>
+      <div><b>영문·중문 페이지</b> · 250,000원</div>
+      <div><b>로고 간단 제작</b> · 150,000원</div>
+      <div><b>사진 보정·이미지 소싱</b> · 100,000원부터</div>
+      <div><b>납기 단축(3일 이내)</b> · 상품가의 20%</div>
+      <div><b>월 유지보수</b> · 월 40,000원 (월 1회 수정 포함)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Process</p>
+      <h2>진행은 이렇게 합니다</h2>
+      <p>자료가 없으셔도 됩니다. 회사 이야기 20분이면 첫 화면에 들어갈 말을 함께 잡습니다.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal"><h3>상담</h3><p>전화나 카톡으로 20분. 업종과 목적, 꼭 알리고 싶은 것만 알려 주세요.</p></div>
+      <div class="step reveal"><h3>자료 정리</h3><p>회사 소개서·사진·로고. 없으면 인터뷰로 제가 글로 잡아 드립니다.</p></div>
+      <div class="step reveal"><h3>초안</h3><p>첫 화면 시안 2개를 먼저 보여 드리고 방향을 정합니다.</p></div>
+      <div class="step reveal"><h3>수정</h3><p>상품별 1~4회. 문구와 사진 교체는 횟수에 포함됩니다.</p></div>
+      <div class="step reveal"><h3>오픈</h3><p>도메인·메일 세팅 후 공개. 사용 안내 1장을 함께 드립니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section style="background:var(--paper-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Why Xentra</p>
+      <h2>다른 곳과 다른 세 가지</h2>
+    </div>
+
+    <div class="why">
+      <div class="why-item reveal">
+        <span class="tag">01 · COST</span>
+        <h3>매달 나가는 돈이 없습니다</h3>
+        <p>유료 호스팅 대신 안정적인 무료 호스팅 위에 올리고 도메인만 연결합니다. 1년에 2만 원이면 유지됩니다. 단, 관리자 화면에서 직접 글을 고치는 방식은 아니고 수정은 저에게 요청하시면 됩니다.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="tag">02 · EYE</span>
+        <h3>25년 경영자의 눈으로 기획합니다</h3>
+        <p>예쁜 디자인보다 먼저, 첫 화면에서 무엇을 보여줘야 문의가 오는지를 잡습니다. 제조·유통·보험·부동산·병원 현장에서 써 온 언어로 정리합니다.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="tag">03 · TRUST</span>
+        <h3>초안을 먼저 보여 드립니다</h3>
+        <p>계약금부터 받고 시작하지 않습니다. 방향이 맞는지 보시고 결정하세요. 완성 후에는 사이트와 소스를 모두 넘겨 드립니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+    </div>
+
+    <div class="faq">
+      <details open>
+        <summary>정말 매달 나가는 비용이 없나요?</summary>
+        <p>서버·호스팅은 무료 서비스(GitHub Pages)를 사용합니다. 도메인만 연 2만 원 안팎이고 그 외 월 비용은 없습니다. 다만 글자를 직접 고치는 관리자 화면은 없어서, 수정은 요청하시면 처리해 드립니다(월 유지보수 또는 건별).</p>
+      </details>
+      <details>
+        <summary>예약·결제·회원 기능도 되나요?</summary>
+        <p>이 안내의 기본 범위는 아닙니다. 그런 기능이 필요하시면 별도로 상담하고, 경우에 따라 다른 솔루션을 권해 드립니다. 되는 것만 말씀드립니다.</p>
+      </details>
+      <details>
+        <summary>회사 메일도 쓸 수 있나요?</summary>
+        <p>회사 도메인 주소로 오는 메일을 대표님 메일로 받는 설정까지 해 드립니다. 그 주소로 답장을 보내는 것(발신)은 별도 유료 서비스가 필요해 따로 안내드립니다.</p>
+      </details>
+      <details>
+        <summary>사진도 없고 무슨 말을 써야 할지 모르겠습니다.</summary>
+        <p>괜찮습니다. 명함이나 회사 소개서, 제품 사진 몇 장이면 시작할 수 있고, 없으면 전화로 20분 이야기해 주세요. 제가 글로 정리해 초안에 넣습니다.</p>
+      </details>
+      <details>
+        <summary>수정은 몇 번까지 되나요?</summary>
+        <p>라이트 1회, 스탠다드 2회, 프리미엄 4회입니다. 문구와 사진 교체는 횟수에 포함되고, 구조를 새로 짜거나 페이지를 추가하는 일은 옵션으로 안내드립니다.</p>
+      </details>
+      <details>
+        <summary>사이트를 다른 업체로 옮길 수 있나요?</summary>
+        <p>가능합니다. 도메인은 처음부터 회사 명의로 등록하고, 호스팅 계정도 회사 앞으로 이전해 드립니다. 완성된 사이트와 소스는 대금 완납 후 회사 소유입니다.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2>20분 통화면 충분합니다</h2>
+    <p>업종과 알리고 싶은 것만 알려 주세요. 견적과 일정은 통화 후 바로 정리해 드립니다. 상담은 무료입니다.</p>
+    <div class="lines">
+      <a class="btn btn-primary big" href="tel:01085282436">010-8528-2436</a>
+      <a class="btn btn-ghost" href="mailto:dennis.kim@xentra.co.kr?subject=%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">dennis.kim@xentra.co.kr</a>
+    </div>
+    <p class="avail">평일 09:00 ~ 20:00 · 통화가 어려우시면 문자나 메일 주셔도 됩니다</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <div><b>XENTRA</b> &nbsp; 젠트라비즈니스파트너스 · 대표 김동순</div>
+    <div>010-8528-2436 · dennis.kim@xentra.co.kr · rotcwatch.com</div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var items = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){
+      items.forEach(function(el){ el.classList.add('on'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){ io.observe(el); });
+  })();
+</script>
+</body>
+</html>

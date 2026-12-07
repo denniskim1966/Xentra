@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xentra.co.kr/sitemap.xml

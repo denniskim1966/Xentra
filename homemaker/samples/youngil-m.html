@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>영일엠(주) | 척추 교정·재활 의료기기 · 1993년부터</title>
+<meta name="description" content="1993년부터 척추 교정·재활 의료기기를 연구·개발·양산해 온 영일엠(주). 라파엘 707 통합 척추치료기, 라파엘 i5 감압·견인, 제로비티 슬링 재활. 12,500여 의료기관 공급.">
+<meta name="theme-color" content="#0E5E6B">
+<style>
+  @font-face{font-family:'Pretendard';src:url('../assets/PretendardVariable.woff2') format('woff2-variations');font-weight:100 900;font-style:normal;font-display:swap}
+  :root{
+    --ink:#0B2430; --ink-2:#153845;
+    --teal:#0E6F7C; --teal-2:#12909F; --teal-dark:#0A4E58;
+    --mint:#E8F4F4; --mint-2:#F2F9FA;
+    --paper:#F7F9FA; --white:#fff;
+    --body:#485B62; --muted:#7C8E94;
+    --line:#DDE7E9; --line-2:#EAF1F2;
+    --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;
+    --wrap:1160px; --pad:clamp(20px,4.4vw,44px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--body);background:var(--white);font-size:16px;line-height:1.75;letter-spacing:-.012em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  h1,h2,h3{color:var(--ink);line-height:1.25;letter-spacing:-.04em;font-weight:720}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+  .mono{font-family:'SF Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase}
+
+  .back{background:#08222B;color:#8FA6AD;font-size:12.5px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .back .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:40px}
+  .back a{color:#C6D7DB}
+  .back a:hover{color:#fff}
+  .back .mark{font-family:'SF Mono',ui-monospace,monospace;font-size:9.5px;letter-spacing:.14em;color:#8FD3DA;border:1px solid rgba(143,211,218,.45);padding:3px 8px}
+
+  header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-2)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand .lg{width:36px;height:36px;border-radius:50%;background:var(--teal);display:grid;place-items:center;color:#fff;flex:none}
+  .brand b{display:block;font-size:16px;letter-spacing:.14em;color:var(--ink);font-weight:800}
+  .brand span{display:block;font-size:8.5px;letter-spacing:.26em;color:var(--muted);margin-top:3px}
+  nav{display:flex;gap:24px}
+  nav a{font-size:14px;color:var(--ink-2)}
+  nav a:hover{color:var(--teal)}
+  .right{display:flex;align-items:center;gap:14px}
+  .call{font-size:14px;font-weight:650;color:var(--ink);letter-spacing:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;font-size:14px;font-weight:650;letter-spacing:-.01em;transition:.18s}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-teal:hover{background:var(--teal-dark);transform:translateY(-1px)}
+  .btn-line{border:1px solid var(--line);color:var(--ink)}
+  .btn-line:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-lg{padding:14px 24px;font-size:14.5px}
+  @media(max-width:1020px){nav{display:none}.call{display:none}}
+  @media(max-width:520px){.brand span{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:
+    radial-gradient(900px 480px at 88% 8%,rgba(18,144,159,.14),rgba(18,144,159,0) 62%),
+    linear-gradient(180deg,#F4FAFB,#FFFFFF)}
+  .hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(26px,4.4vw,60px);align-items:center;
+    padding-top:clamp(40px,6vw,78px);padding-bottom:clamp(36px,5vw,64px)}
+  .badges{display:flex;flex-wrap:wrap;gap:6px}
+  .bdg{font-family:'SF Mono',ui-monospace,monospace;font-size:9.5px;letter-spacing:.1em;padding:4px 8px;border:1px solid #CBE2E5;color:var(--teal-dark);background:#fff}
+  h1{margin-top:20px;font-size:clamp(30px,4.2vw,50px);line-height:1.24;letter-spacing:-.05em;font-weight:780}
+  h1 em{font-style:normal;color:var(--teal)}
+  .hero p{margin-top:18px;font-size:clamp(15px,1.45vw,16.5px);max-width:31em}
+  .hero p b{color:var(--ink)}
+  .acts{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .hero .note{margin-top:14px;font-size:12px;color:var(--muted)}
+  .device{position:relative}
+  .device .frame{background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px;box-shadow:0 30px 70px -40px rgba(11,36,48,.45)}
+  .device img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .device .cap{position:absolute;left:-8px;bottom:-8px;background:var(--ink);color:#D6E5E8;padding:10px 14px;font-size:11.5px;line-height:1.5}
+  .device .cap b{display:block;color:#fff;font-size:12.5px;letter-spacing:.02em}
+  @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.device{order:2}}
+
+  /* numbers */
+  .nums{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--mint-2)}
+  .nums .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .num{padding:24px 22px;border-left:1px solid var(--line-2)}
+  .num:first-child{border-left:0;padding-left:0}
+  .num b{display:block;font-size:clamp(22px,2.5vw,30px);color:var(--ink);letter-spacing:-.045em;font-weight:800}
+  .num b span{font-size:.55em;color:var(--teal);margin-left:2px}
+  .num small{display:block;font-size:12.5px;color:var(--muted);margin-top:5px}
+  @media(max-width:760px){.nums .wrap{grid-template-columns:1fr 1fr}.num{padding:18px 0;border-left:0}
+    .num:nth-child(even){border-left:1px solid var(--line-2);padding-left:18px}}
+
+  .sec{padding:clamp(56px,7vw,96px) 0}
+  .sec-head{max-width:740px}
+  .kick{display:inline-flex;align-items:center;gap:9px;font-family:'SF Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);font-weight:700}
+  .kick:before{content:"";width:20px;height:1px;background:var(--teal)}
+  .sec-head h2{margin-top:12px;font-size:clamp(25px,3.3vw,38px)}
+  .sec-head p{margin-top:14px;font-size:15.5px}
+  .sec-head p b{color:var(--ink)}
+  .alt{background:var(--paper)}
+
+  /* products */
+  .plist{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(26px,3.4vw,42px)}
+  .pc{border:1px solid var(--line);background:#fff;padding:26px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;transition:.2s}
+  .pc:hover{border-color:#B9D9DD;box-shadow:0 26px 50px -38px rgba(11,36,48,.5)}
+  .pc .series{font-family:'SF Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}
+  .pc h3{font-size:20px;margin-top:8px;letter-spacing:-.035em}
+  .pc p{font-size:13.5px;margin-top:10px}
+  .pc .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+  .pc .tags span{font-size:11px;border:1px solid var(--line-2);background:var(--mint-2);color:var(--teal-dark);padding:3px 8px}
+  .pc .ic{width:46px;height:46px;color:#B7D2D6;flex:none}
+  @media(max-width:820px){.plist{grid-template-columns:1fr}}
+
+  /* system */
+  .system{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4.4vw,58px);align-items:center}
+  .system .img{border:1px solid var(--line);padding:10px;background:#fff}
+  .system .img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .syslist{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+  .syslist div{background:#fff;padding:16px 16px 18px}
+  .syslist b{display:block;font-size:14px;color:var(--ink);letter-spacing:-.02em}
+  .syslist span{display:block;font-size:12px;color:var(--muted);margin-top:4px;line-height:1.6}
+  @media(max-width:880px){.system{grid-template-columns:1fr}}
+
+  /* support */
+  .sup{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(26px,3.2vw,40px)}
+  .s{border-top:2px solid var(--teal);background:#fff;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px}
+  .s .n{font-family:'SF Mono',ui-monospace,monospace;font-size:10px;color:var(--teal);letter-spacing:.12em}
+  .s h3{font-size:16px;margin-top:10px}
+  .s p{font-size:12.8px;margin-top:8px}
+  @media(max-width:900px){.sup{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.sup{grid-template-columns:1fr}}
+
+  .certs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .certs span{font-size:12px;padding:7px 11px;border:1px solid var(--line);background:#fff;color:var(--ink-2)}
+
+  /* demo / catalog */
+  .demo{background:var(--mint-2);border-top:1px solid var(--line)}
+  .dwrap{display:grid;grid-template-columns:.88fr 1.12fr;gap:clamp(26px,4vw,54px);align-items:start}
+  .demo h2{font-size:clamp(25px,3.2vw,36px);margin-top:12px}
+  .demo p.lead{margin-top:14px;font-size:15px}
+  .dinfo{margin-top:24px;border-top:1px solid var(--line)}
+  .dinfo div{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;align-items:baseline}
+  .dinfo span{color:var(--muted);width:56px;flex:none}
+  .dinfo b{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+  .book{background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px -44px rgba(11,36,48,.5)}
+  .book .hd{padding:20px 24px;border-bottom:1px solid var(--line-2);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .book .hd h3{font-size:17px}
+  .book .hd span{font-size:11.5px;color:var(--teal);background:var(--mint);padding:3px 8px}
+  .book .bd{padding:clamp(18px,2.8vw,26px)}
+  .fld{display:flex;flex-direction:column;gap:5px;margin-top:12px}
+  .fld label{font-size:11.5px;color:var(--ink);font-weight:650}
+  .fld input,.fld select,.fld textarea{font:inherit;font-size:13.5px;padding:10px 11px;border:1px solid var(--line);background:#FBFDFD;color:var(--ink);width:100%}
+  .fld textarea{min-height:64px;resize:vertical}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--teal);background:#fff}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .pickdate{display:grid;grid-template-columns:1fr;gap:10px;margin-top:6px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips button{font-size:12px;padding:7px 10px;border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.15s}
+  .chips button:hover{border-color:var(--teal);color:var(--teal)}
+  .chips button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  .chips button:disabled{color:#C3CED1;border-color:var(--line-2);cursor:not-allowed}
+  .interest{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:8px;font-size:12.5px}
+  .interest label{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2)}
+  .interest input{accent-color:var(--teal);width:15px;height:15px}
+  .summary{margin-top:16px;border:1px solid #C6E1E4;background:#F5FBFC;padding:14px 16px;font-size:12.5px;color:#2C5961;line-height:1.8}
+  .summary b{display:block;color:#0B4A53;font-size:12.5px;margin-bottom:4px}
+  .summary .empty{color:#7C979D}
+  .book .send{width:100%;margin-top:14px}
+  .book .fine{font-size:11px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.6}
+  .done{display:none;margin-top:14px;border:1px solid #BFE0D6;background:#F1FBF6;padding:14px 16px;font-size:12.5px;color:#28604C;line-height:1.8}
+  .done.on{display:block}
+  .done b{display:block;color:#0D6B4F;font-size:13px;margin-bottom:4px}
+  @media(max-width:900px){.dwrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+  .story{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(26px,4.4vw,56px);align-items:center}
+  .story img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
+  .tl{list-style:none;margin-top:22px;border-left:1px solid var(--line)}
+  .tl li{padding:0 0 18px 20px;position:relative}
+  .tl li:before{content:"";position:absolute;left:-4px;top:8px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+  .tl b{display:block;font-size:14.5px;color:var(--ink)}
+  .tl span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+  @media(max-width:880px){.story{grid-template-columns:1fr}}
+
+  footer{background:#08222B;color:#8098A0;font-size:12px;padding:32px 0;line-height:1.9}
+  footer b{color:#D8E6E9;letter-spacing:.12em;font-size:12px}
+  footer .r{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  footer .disc{margin-top:14px;border-top:1px solid rgba(255,255,255,.09);padding-top:12px;color:#5F777F;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a:hover{color:#fff}
+
+  .reveal{opacity:1}
+  .js .reveal{opacity:0;transform:translateY(14px);transition:.7s ease}
+  .js .reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="back">
+  <div class="wrap">
+    <a href="../index.html#portfolio">← 홈메이커 포트폴리오로 돌아가기</a>
+    <span class="mark">PORTFOLIO SAMPLE · 리뉴얼 시안</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <span class="lg"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3.4c3.8 3 6 6.2 6 9.2a6 6 0 0 1-12 0c0-3 2.2-6.2 6-9.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 8v10M9.4 12h5.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      <span><b>YOUNGIL M</b><span>영일엠(주) · SPINE CARE SYSTEM</span></span>
+    </a>
+    <nav>
+      <a href="#products">제품</a>
+      <a href="#system">임상 솔루션</a>
+      <a href="#support">고객지원</a>
+      <a href="#story">회사 소개</a>
+      <a href="#demo">데모 신청</a>
+    </nav>
+    <div class="right">
+      <a class="call" href="tel:15448501">1544-8501</a>
+      <a class="btn btn-teal" href="#demo">데모 · 카탈로그 신청</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="badges">
+        <span class="bdg">SINCE 1993</span>
+        <span class="bdg">FDA 등록</span>
+        <span class="bdg">CE 인증</span>
+        <span class="bdg">기업부설연구소</span>
+      </div>
+      <h1>척추를 바로 세우는 기술,<br><em>33년</em>의 임상</h1>
+      <p>1993년 수입 장비로 시작해, 1997년 국산화에 성공했습니다. 지금은 <b>12,500여 의료기관</b>과 <b>20여 개국</b>이 영일엠의 테이블 위에서 치료합니다.</p>
+      <div class="acts">
+        <a class="btn btn-teal btn-lg" href="#demo">제품 데모 신청</a>
+        <a class="btn btn-line btn-lg" href="#products">제품 라인업 보기</a>
+      </div>
+      <p class="note">비수술 척추 치료 · 교정 · 감압 · 재활을 한 시스템으로</p>
+    </div>
+    <div class="device">
+      <div class="frame"><img src="../assets/youngil-device.jpg" alt="영일엠 척추 치료 테이블 제품 이미지(연출 컷)"></div>
+      <div class="cap"><b>Raphael 707 Series</b>통합 척추 치료 테이블 · 오토드롭·플렉션·감압견인</div>
+    </div>
+  </div>
+</section>
+
+<div class="nums">
+  <div class="wrap">
+    <div class="num"><b>12,500<span>+</span></b><small>공급 의료기관</small></div>
+    <div class="num"><b>20<span>+</span></b><small>수출 국가</small></div>
+    <div class="num"><b>10<span>년+</span></b><small>FDA · CE 수출 경력</small></div>
+    <div class="num"><b>4<span>세대</span></b><small>라파엘 플랫폼 개발</small></div>
+  </div>
+</div>
+
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kick">Product Lineup</span>
+      <h2>치료 방식에 맞춰 고르는 네 가지 플랫폼</h2>
+      <p>교정·감압·견인·재활. 한 가지 테이블로 모두 해결하기보다, <b>병원의 진료 프로토콜에 맞춰</b> 조합합니다.</p>
+    </div>
+    <div class="plist reveal">
+      <article class="pc">
+        <div>
+          <span class="series">Raphael 707 Series</span>
+          <h3>통합 척추 치료 테이블</h3>
+          <p>전기 오토드롭, 카이로프랙틱 플렉션, 견인·감압을 하나의 테이블에 담았습니다. 의사가 자신의 교정 테크닉을 만들 수 있도록 설계된 4세대 플랫폼입니다.</p>
+          <div class="tags"><span>오토드롭</span><span>플렉션</span><span>감압·견인</span><span>IT 융복합</span></div>
+        </div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><rect x="5" y="24" width="38" height="8" rx="3" stroke="currentColor" stroke-width="2"/><path d="M10 32v7M38 32v7M12 24V18h9v6M26 24v-7h9v7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="14" r="3" stroke="currentColor" stroke-width="2"/></svg>
+      </article>
+      <article class="pc">
+        <div>
+          <span class="series">Raphael i5 Series</span>
+          <h3>감압 · 견인 치료기</h3>
+          <p>경추·요추 부위별 자동 프로그램으로 견인 치료가 가능한 정형용 견인치료기. 스마트 트랙션 시스템으로 좁은 공간에서도 효율적으로 운용합니다.</p>
+          <div class="tags"><span>경추·요추</span><span>자동 프로그램</span><span>컴팩트</span></div>
+        </div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><rect x="6" y="26" width="36" height="7" rx="3" stroke="currentColor" stroke-width="2"/><path d="M12 26V15h24v11M12 33v6M36 33v6M18 20h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </article>
+      <article class="pc">
+        <div>
+          <span class="series">Raphael 606 · 404</span>
+          <h3>리엔더 · 드롭 전용 테이블</h3>
+          <p>리엔더 테이블 정식 라이선싱으로 완성한 606 시리즈, 탐슨 테크닉에 최적화된 404 드롭 전용 테이블. 시술 환경에 맞춘 수직드롭과 엘리베이션을 제공합니다.</p>
+          <div class="tags"><span>수직드롭</span><span>엘리베이션</span><span>메모리 플렉션</span></div>
+        </div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><path d="M7 27h34M10 27v9M38 27v9M16 27V13M32 27V13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 20h16" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+      </article>
+      <article class="pc">
+        <div>
+          <span class="series">Zerovity · Saso</span>
+          <h3>슬링 재활 · 진동 케어</h3>
+          <p>중력을 제어하는 전신 슬링·풀리 시스템으로 목·어깨부터 허리·관절까지 단계별 재활. 가정용 제로비티홈과 의료용 진동기 Saso도 함께 공급합니다.</p>
+          <div class="tags"><span>전신 슬링</span><span>타워풀리</span><span>가정용</span><span>진동 케어</span></div>
+        </div>
+        <svg class="ic" viewBox="0 0 48 48" fill="none"><path d="M24 5v10M12 42V26a12 12 0 0 1 24 0v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M17 42V28M31 42V28" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="19" r="2.4" stroke="currentColor" stroke-width="2"/></svg>
+      </article>
+    </div>
+    <p style="margin-top:14px;font-size:11.5px;color:var(--muted)">※ 제품 설명은 영일엠 공개 자료를 참고해 정리했습니다. 상세 사양은 상담 시 카탈로그로 확인해 주세요.</p>
+  </div>
+</section>
+
+<section class="sec alt" id="system">
+  <div class="wrap system">
+    <div class="img reveal"><img src="../assets/youngil-room.jpg" alt="척추 치료실 연출 이미지"></div>
+    <div class="reveal">
+      <span class="kick">Spine Care System</span>
+      <h2 style="margin-top:12px;font-size:clamp(24px,3.2vw,34px)">장비가 아니라<br>치료 시스템을 공급합니다</h2>
+      <p style="margin-top:14px">테이블 한 대를 파는 것으로 끝내지 않습니다. 교정·이완·운동재활이 한 흐름으로 이어지도록 <b>장비·프로토콜·교육</b>을 함께 설계합니다.</p>
+      <div class="syslist">
+        <div><b>통합 테크닉 교정</b><span>칵스·리엔더·탐슨 테크닉을 메모리 제어로</span></div>
+        <div><b>경추·요추 감압</b><span>체형과 상태에 맞춘 간헐적 감압 프로그램</span></div>
+        <div><b>근막이완 · 도수</b><span>연부조직·롤핑 등 메뉴얼 테크닉 적용</span></div>
+        <div><b>운동재활 슬링</b><span>허리·디스크·무릎·어깨 재활과 체형교정</span></div>
+      </div>
+      <div class="certs">
+        <span>미국 FDA 등록</span><span>유럽 CE 인증</span><span>벤처기업 인증</span><span>이노비즈 인증</span><span>기업부설연구소</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="support">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kick">Customer Care</span>
+      <h2>도입 전보다 도입 후가 더 중요합니다</h2>
+      <p>장비가 멈추면 진료도 멈춥니다. <b>직영 A/S와 교육, 금융·보상판매</b>까지 한 창구에서 처리합니다.</p>
+    </div>
+    <div class="sup reveal">
+      <div class="s"><span class="n">01</span><h3>책임 A/S</h3><p>수도권·대전충청·부울경 직영, 대구경북·광주전남 대리점. 원격 지원과 방문 지원을 병행합니다.</p></div>
+      <div class="s"><span class="n">02</span><h3>금융 솔루션</h3><p>할부·리스와 자체 신용 할부로 도입 부담을 낮춥니다. 병원 상황에 맞춰 설계합니다.</p></div>
+      <div class="s"><span class="n">03</span><h3>보상판매</h3><p>노후 장비를 최신 모델로 교체. 자사·타사·수입 장비 구분 없이 상담합니다.</p></div>
+      <div class="s"><span class="n">04</span><h3>제품 체험</h3><p>본사 2층 교육전시장에서 직접 비교·체험. 30년 임상 노하우로 시스템 구축을 돕습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="demo">
+  <div class="wrap dwrap">
+    <div class="reveal">
+      <span class="kick">Demo &amp; Catalog</span>
+      <h2>우리 병원에 맞는 조합,<br>직접 보고 결정하세요</h2>
+      <p class="lead">제품 데모와 카탈로그, 견적을 한 번에 신청하실 수 있습니다. 담당자가 확인 후 방문 일정을 확정해 드립니다.</p>
+      <div class="dinfo">
+        <div><span>본사</span><b>경기도 성남시 중원구 둔촌대로 400 스타우드아파트형공장 7층</b></div>
+        <div><span>전시장</span><b>같은 건물 2층 교육전시장 (무료 주차)</b></div>
+        <div><span>대표전화</span><b>1544-8501</b></div>
+        <div><span>이메일</span><b>sales@01m.co.kr</b></div>
+      </div>
+      <p style="margin-top:16px;font-size:11.5px;color:var(--muted)">※ 이 페이지는 홈메이커 제작 시안입니다. 아래 신청은 실제 예약으로 접수되지 않습니다.</p>
+    </div>
+
+    <div class="book reveal">
+      <div class="hd">
+        <h3>데모 · 카탈로그 신청</h3>
+        <span>시안 · 실제 접수 아님</span>
+      </div>
+      <div class="bd">
+        <div class="row2">
+          <div class="fld"><label for="h-name">병원·의원명 *</label><input id="h-name" type="text" placeholder="예) 성남연세한의원"></div>
+          <div class="fld"><label for="h-person">담당자 *</label><input id="h-person" type="text" placeholder="성함"></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="h-phone">연락처 *</label><input id="h-phone" type="tel" placeholder="010-0000-0000"></div>
+          <div class="fld"><label for="h-product">관심 제품</label>
+            <select id="h-product">
+              <option>Raphael 707 통합 척추 치료 테이블</option>
+              <option>Raphael i5 감압·견인 치료기</option>
+              <option>Raphael 606 · 404 리엔더/드롭</option>
+              <option>Zerovity 슬링 재활 · Saso</option>
+              <option>아직 미정 (상담 후 결정)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fld">
+          <label>방문 희망일 <span style="color:var(--muted);font-weight:400">(평일)</span></label>
+          <div class="chips" id="dates"></div>
+        </div>
+        <div class="fld">
+          <label>희망 시간</label>
+          <div class="chips" id="times"></div>
+        </div>
+
+        <div class="fld">
+          <label>신청 항목</label>
+          <div class="interest">
+            <label><input type="checkbox" class="it" value="제품 데모" checked>제품 데모</label>
+            <label><input type="checkbox" class="it" value="카탈로그 PDF" checked>카탈로그 PDF</label>
+            <label><input type="checkbox" class="it" value="견적 상담">견적 상담</label>
+            <label><input type="checkbox" class="it" value="보상판매">보상판매</label>
+          </div>
+        </div>
+
+        <div class="fld"><label for="h-msg">요청 사항</label><textarea id="h-msg" placeholder="예) 도수치료실 신규 개설, 2대 도입 희망"></textarea></div>
+
+        <div class="summary" id="summary" aria-live="polite">
+          <b>신청 내용 미리보기</b>
+          <div class="empty" id="sumEmpty">병원명·날짜·시간을 선택하시면 여기에 정리됩니다.</div>
+          <div id="sumBody" hidden></div>
+        </div>
+
+        <button class="btn btn-teal send" type="button" id="sendBtn">신청서 보내기</button>
+        <p class="fine">메일 앱으로 내용이 전달됩니다 · 1544-8501</p>
+        <div class="done" id="done"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="story">
+  <div class="wrap story">
+    <img class="reveal" src="../assets/clinic-interior.jpg" alt="교육·전시 공간 연출 이미지">
+    <div class="reveal">
+      <span class="kick">Since 1993</span>
+      <h2 style="margin-top:12px;font-size:clamp(24px,3.2vw,34px)">수입하던 장비를,<br>세계가 찾는 장비로</h2>
+      <p style="margin-top:14px">1993년 영일무역으로 시작해 1997년 Tech Know 303을 개발하며 국산화의 길을 열었습니다. 이후 라파엘 707을 4세대까지 발전시키며 <b>비수술 척추 치료의 기준</b>을 만들어 왔습니다.</p>
+      <ul class="tl">
+        <li><b>1993 · 영일무역 설립</b><span>카이로프랙틱 장비와 임상 자료 수입</span></li>
+        <li><b>1997 · Tech Know 303 개발</b><span>비수술 척추 치료기 국산화</span></li>
+        <li><b>2000s · Raphael 707 출시</b><span>추나·도수·교정 통합 테이블, 4세대까지 발전</span></li>
+        <li><b>2010s · FDA·CE 수출</b><span>미국·유럽·호주·아시아 20여 개국 공급</span></li>
+        <li><b>2020s · K-Spine Care Academy</b><span>임상 교육과 시스템 구축 지원</span></li>
+      </ul>
+      <p style="margin-top:10px;font-size:11.5px;color:var(--muted)">※ 연혁은 영일엠 공개 자료를 참고해 재구성한 시안입니다.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="r">
+      <div><b>YOUNGIL M</b> · 영일엠(주) · 대표 문경록<br>경기도 성남시 중원구 둔촌대로 400 (상대원동) 스타우드아파트형공장 7층</div>
+      <div style="text-align:right">1544-8501 · sales@01m.co.kr<br>www.01m.co.kr</div>
+    </div>
+    <div class="disc">
+      <span>홈메이커 제작 포트폴리오 시안 · 기업·제품 정보는 영일엠 공개 자료를 참고했고, 사진은 연출 컷입니다.</span>
+      <a href="../index.html#portfolio">← 홈메이커 포트폴리오</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+var els = document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{threshold:.12});
+  els.forEach(function(el){io.observe(el);});
+} else { els.forEach(function(el){el.classList.add('on');}); }
+
+/* ---- date & time chips ---- */
+var dateChips = document.getElementById('dates');
+var timeChips = document.getElementById('times');
+var state = { date:'', time:'' };
+var DAYS = ['일','월','화','수','목','금','토'];
+
+(function buildDates(){
+  var d = new Date();
+  d.setHours(0,0,0,0);
+  var added = 0, guard = 0;
+  while(added < 6 && guard < 30){
+    guard++;
+    d.setDate(d.getDate() + 1);
+    if(d.getDay() === 0 || d.getDay() === 6) continue;
+    added++;
+    var label = (d.getMonth()+1) + '/' + d.getDate() + ' (' + DAYS[d.getDay()] + ')';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = label;
+    btn.dataset.value = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    btn.dataset.label = label;
+    btn.setAttribute('aria-pressed','false');
+    dateChips.appendChild(btn);
+  }
+})();
+
+['10:00','11:00','14:00','15:00','16:00'].forEach(function(t){
+  var b = document.createElement('button');
+  b.type='button'; b.textContent=t; b.dataset.value=t; b.setAttribute('aria-pressed','false');
+  timeChips.appendChild(b);
+});
+
+function pick(container, btn){
+  container.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', b===btn ? 'true':'false'); });
+  var val = btn.dataset.value;
+  if(container === dateChips){ state.date = val; state.dateLabel = btn.dataset.label; }
+  else { state.time = val; }
+  render();
+}
+
+dateChips.addEventListener('click', function(e){ var b=e.target.closest('button'); if(b) pick(dateChips,b); });
+timeChips.addEventListener('click', function(e){ var b=e.target.closest('button'); if(b) pick(timeChips,b); });
+
+function interests(){
+  return Array.prototype.map.call(document.querySelectorAll('.it:checked'), function(i){ return i.value; });
+}
+
+function render(){
+  var hospital = document.getElementById('h-name').value.trim();
+  var person = document.getElementById('h-person').value.trim();
+  var phone = document.getElementById('h-phone').value.trim();
+  var product = document.getElementById('h-product').value;
+  var body = document.getElementById('sumBody');
+  var empty = document.getElementById('sumEmpty');
+  var any = hospital || person || phone || state.date || state.time;
+  if(!any){ empty.hidden = false; body.hidden = true; empty.textContent = '병원명·날짜·시간을 선택하시면 여기에 정리됩니다.'; return; }
+  empty.hidden = true; body.hidden = false;
+  var its = interests();
+  body.innerHTML =
+    '<div>병원 — ' + (hospital || '<span style="color:#B23B3B">미입력</span>') + '</div>' +
+    '<div>담당자 — ' + (person || '-') + ' · ' + (phone || '-') + '</div>' +
+    '<div>제품 — ' + product + '</div>' +
+    '<div>방문 — ' + (state.dateLabel ? state.dateLabel + ' ' + (state.time || '시간 미선택') : '<span style="color:#B23B3B">날짜 미선택</span>') + '</div>' +
+    '<div>신청 — ' + (its.length ? its.join(' · ') : '선택 없음') + '</div>';
+}
+
+['h-name','h-person','h-phone'].forEach(function(id){ document.getElementById(id).addEventListener('input', render); });
+document.getElementById('h-product').addEventListener('change', render);
+document.querySelectorAll('.it').forEach(function(i){ i.addEventListener('change', render); });
+
+document.getElementById('sendBtn').addEventListener('click', function(){
+  var hospital = document.getElementById('h-name').value.trim();
+  var person = document.getElementById('h-person').value.trim();
+  var phone = document.getElementById('h-phone').value.trim();
+  var done = document.getElementById('done');
+  if(!hospital || !person || !phone || !state.date || !state.time){
+    done.classList.add('on');
+    done.innerHTML = '<b>확인해 주세요</b>병원명, 담당자, 연락처, 방문일과 시간을 모두 선택해 주세요.';
+    return;
+  }
+  var product = document.getElementById('h-product').value;
+  var its = interests().join(', ');
+  var msg = document.getElementById('h-msg').value.trim();
+  var lines = [
+    '영일엠 데모·카탈로그 신청',
+    '',
+    '병원: ' + hospital,
+    '담당자: ' + person,
+    '연락처: ' + phone,
+    '제품: ' + product,
+    '방문 희망: ' + state.date + ' ' + state.time,
+    '신청 항목: ' + its,
+    '요청 사항: ' + (msg || '-'),
+    '',
+    '(홈메이커 포트폴리오 시안 페이지에서 작성)'
+  ].join('\n');
+  var href = 'mailto:sales@01m.co.kr?subject=' + encodeURIComponent('[데모 신청] ' + hospital + ' · ' + state.date + ' ' + state.time) + '&body=' + encodeURIComponent(lines);
+  done.classList.add('on');
+  done.innerHTML = '<b>신청서가 준비되었습니다</b>' + hospital + ' · ' + state.dateLabel + ' ' + state.time + ' · ' + product
+    + '<br>메일 앱에서 내용을 확인하고 보내 주세요. 급하시면 1544-8501로 전화 주시면 됩니다.'
+    + '<br><a href="' + href + '" style="color:#0D6B4F;font-weight:650;text-decoration:underline">메일로 다시 열기</a>';
+  window.location.href = href;
+});
+</script>
+</body>
+</html>
