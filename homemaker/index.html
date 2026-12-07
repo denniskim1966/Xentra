@@ -5,441 +5,82 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>홈메이커 · 기업·매장 홈페이지 제작 | 월 호스팅비 0원, 25만 원부터</title>
 <meta name="description" content="25년 기업 경영·B2B 경험을 가진 젠트라비즈니스파트너스 AI 경영혁신파트가 만드는 기업·매장 홈페이지. 제작비 25만·50만·100만 원, 월 호스팅비 0원, 도메인 실비만. 소유권 100% 인계.">
-<meta property="og:title" content="홈메이커 · 월 호스팅비 0원, 25년 경영자 눈높이의 홈페이지 제작">
-<meta property="og:description" content="제작비 25만 원부터. 기획부터 디자인·개발·검색 등록까지 한 번에. 도메인 값만 내면 매달 나가는 서버비가 없습니다.">
+<meta property="og:title" content="홈메이커 · 기업·매장 홈페이지 제작 | 월 호스팅비 0원, 25만 원부터">
+<meta property="og:description" content="25년 기업 경영·B2B 경험을 가진 젠트라비즈니스파트너스 AI 경영혁신파트가 만드는 기업·매장 홈페이지. 제작비 25만·50만·100만 원, 월 호스팅비 0원, 도메인 실비만. 소유권 100% 인계.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="홈메이커 HOMEMAKER">
 <meta name="theme-color" content="#0B1220">
 <link rel="preload" href="assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/homemaker.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1220'/%3E%3Cpath d='M8 17.5 16 10l8 7.5V24H8z' fill='none' stroke='%235B8CFF' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
-<style>
-  @font-face{font-family:'Pretendard';src:url('assets/PretendardVariable.woff2') format('woff2-variations');font-weight:100 900;font-style:normal;font-display:swap}
-  :root{
-    --ink:#0B1220;
-    --ink-2:#1A2436;
-    --body:#39445A;
-    --muted:#6A7488;
-    --line:#E4E8EF;
-    --line-2:#EFF2F6;
-    --bg:#FFFFFF;
-    --surface:#F5F7FA;
-    --surface-2:#0E1727;
-    --brand:#2B54F5;
-    --brand-dark:#1B3BD0;
-    --brand-soft:#EBF0FF;
-    --ok:#0E9F6E;
-    --warm:#F7F4EE;
-    --radius:14px;
-    --shadow:0 1px 2px rgba(11,18,32,.04), 0 12px 40px -18px rgba(11,18,32,.22);
-    --sans:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;
-    --mono:'SF Mono','JetBrains Mono','Roboto Mono',ui-monospace,monospace;
-    --wrap:1180px;
-    --pad:clamp(20px,4.4vw,40px);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-  body{
-    font-family:var(--sans);color:var(--body);background:var(--bg);
-    font-size:16.5px;line-height:1.7;letter-spacing:-0.012em;word-break:keep-all;
-    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
-  }
-  ::selection{background:#D7E1FF;color:var(--ink)}
-  a{color:inherit;text-decoration:none}
-  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  img{max-width:100%;display:block}
-  h1,h2,h3,h4{color:var(--ink);line-height:1.22;letter-spacing:-0.038em;font-weight:750}
-  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
-  .mono{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;font-size:11px;font-weight:600}
-
-  /* ---------- buttons ---------- */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:10px;
-    padding:14px 22px;font-size:15px;font-weight:650;letter-spacing:-0.02em;line-height:1.2;
-    transition:transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;white-space:nowrap}
-  .btn svg{width:16px;height:16px;flex:none}
-  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px -12px rgba(43,84,245,.75)}
-  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
-  .btn-dark{background:var(--ink);color:#fff}
-  .btn-dark:hover{background:#1A2436;transform:translateY(-1px)}
-  .btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
-  .btn-ghost:hover{border-color:#C9D1E0;background:#FAFBFD}
-  .btn-sm{padding:10px 15px;font-size:13.5px;border-radius:8px}
-  .btn-block{width:100%}
-
-  /* ---------- header ---------- */
-  header{position:sticky;top:0;z-index:70;background:rgba(255,255,255,.9);
-    backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s, box-shadow .2s}
-  header.stuck{border-bottom-color:var(--line);box-shadow:0 8px 24px -22px rgba(11,18,32,.5)}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px}
-  .brand{display:flex;align-items:center;gap:10px;min-width:0}
-  .brand-mark{width:34px;height:34px;border-radius:9px;background:var(--ink);display:grid;place-items:center;flex:none}
-  .brand-mark svg{width:19px;height:19px}
-  .brand-txt{display:flex;flex-direction:column;line-height:1.15}
-  .brand-txt b{font-size:16.5px;letter-spacing:.16em;font-weight:800;color:var(--ink)}
-  .brand-txt span{font-size:10.5px;letter-spacing:.34em;color:var(--muted);margin-top:3px}
-  nav.menu{display:flex;align-items:center;gap:4px}
-  nav.menu a{font-size:14.5px;color:var(--ink-2);padding:9px 12px;border-radius:8px;letter-spacing:-0.02em}
-  nav.menu a:hover{background:var(--surface);color:var(--brand)}
-  .head-cta{display:flex;align-items:center;gap:10px}
-  .head-cta .tel{font-size:14px;font-weight:650;color:var(--ink);letter-spacing:0}
-  .burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:9px;place-items:center}
-  .burger span{display:block;width:17px;height:2px;background:var(--ink);position:relative}
-  .burger span:before,.burger span:after{content:"";position:absolute;left:0;width:17px;height:2px;background:var(--ink)}
-  .burger span:before{top:-5.5px}.burger span:after{top:5.5px}
-  .mobile-menu{display:none;border-top:1px solid var(--line-2);background:#fff}
-  .mobile-menu a{display:block;padding:14px 0;border-bottom:1px solid var(--line-2);font-size:15px;color:var(--ink-2)}
-  .mobile-menu.open{display:block}
-  @media (max-width:1000px){
-    nav.menu{display:none}
-    .head-cta .tel{display:none}
-    .burger{display:grid}
-    .bar{height:64px}
-  }
-
-  /* ---------- hero ---------- */
-  .hero{position:relative;overflow:hidden;padding:clamp(44px,6.4vw,78px) 0 clamp(40px,5.4vw,64px);
-    background:
-      radial-gradient(1100px 520px at 82% -10%, rgba(43,84,245,.13), rgba(43,84,245,0) 62%),
-      linear-gradient(180deg,#FFFFFF 0%,#FBFCFF 100%)}
-  .hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
-    background-image:linear-gradient(to right,rgba(11,18,32,.045) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,18,32,.045) 1px,transparent 1px);
-    background-size:64px 64px;
-    mask-image:radial-gradient(120% 90% at 70% 0%,#000 0%,transparent 68%);
-    -webkit-mask-image:radial-gradient(120% 90% at 70% 0%,#000 0%,transparent 68%)}
-  .hero .wrap{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,3.6vw,48px);align-items:center}
-  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:650;color:var(--brand);
-    background:var(--brand-soft);border:1px solid #DCE4FF;padding:6px 12px;border-radius:999px;letter-spacing:-0.01em}
-  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
-  h1{margin:20px 0 0;font-size:clamp(32px,4vw,50px);font-weight:800;letter-spacing:-0.052em;line-height:1.16}
-  h1 em{font-style:normal;color:var(--brand)}
-  .hero-sub{margin-top:20px;font-size:clamp(15px,1.4vw,17px);color:var(--body);max-width:32em}
-  .hero-sub b{color:var(--ink);font-weight:650}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-  .hero-note{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-size:13px;color:var(--muted)}
-  .hero-note span{display:inline-flex;align-items:center;gap:6px}
-  .hero-note svg{width:14px;height:14px;color:var(--ok)}
-
-  /* browser mock */
-  .mock{position:relative;perspective:1200px}
-  .browser{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
-    box-shadow:0 2px 4px rgba(11,18,32,.04),0 30px 70px -30px rgba(11,18,32,.4);transform:rotate(.6deg)}
-  .browser-top{display:flex;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line-2);background:#F8FAFD}
-  .dots{display:flex;gap:5px}
-  .dots i{width:8px;height:8px;border-radius:50%;background:#D5DBE6;display:block}
-  .url{flex:1;font-family:var(--mono);font-size:10.5px;color:#8A93A6;background:#fff;border:1px solid var(--line-2);
-    border-radius:5px;padding:3px 8px;letter-spacing:.02em;text-transform:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .browser img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top center}
-  .float{position:absolute;background:#fff;border:1px solid var(--line);border-radius:11px;padding:11px 14px;
-    box-shadow:0 18px 40px -22px rgba(11,18,32,.55);display:flex;align-items:center;gap:10px;font-size:12.5px}
-  .float b{display:block;font-size:15px;color:var(--ink);letter-spacing:-0.03em;line-height:1.25}
-  .float span{color:var(--muted);font-size:11.5px}
-  .float .ico{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand);flex:none}
-  .float .ico svg{width:17px;height:17px}
-  .float-a{left:-14px;bottom:34px}
-  .float-b{right:-10px;top:-16px;background:var(--ink);border-color:var(--ink);color:#fff}
-  .float-b b{color:#fff}
-  .float-b .ico{background:rgba(255,255,255,.12);color:#9BB4FF}
-  @media (max-width:980px){
-    .hero .wrap{grid-template-columns:1fr}
-    .mock{margin-top:6px;order:2}
-    .float-a{left:0;bottom:-14px}
-    .float-b{right:0;top:-12px}
-  }
-
-  /* ---------- metrics ---------- */
-  .metrics{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
-  .metrics .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-  .metric{padding:26px 24px;border-left:1px solid var(--line-2)}
-  .metric:first-child{border-left:0;padding-left:0}
-  .metric b{display:block;font-size:clamp(22px,2.4vw,30px);color:var(--ink);letter-spacing:-0.05em;line-height:1.1;font-weight:800}
-  .metric b em{font-style:normal;color:var(--brand)}
-  .metric span{display:block;margin-top:7px;font-size:13px;color:var(--muted);letter-spacing:-0.01em}
-  @media (max-width:760px){
-    .metrics .wrap{grid-template-columns:repeat(2,1fr)}
-    .metric{padding:20px 16px;border-top:1px solid var(--line-2)}
-    .metric:nth-child(1),.metric:nth-child(2){border-top:0}
-    .metric:nth-child(odd){border-left:0;padding-left:0}
-  }
-
-  /* ---------- section shell ---------- */
-  section{position:relative}
-  .sec{padding:clamp(56px,7vw,96px) 0}
-  .sec.tight{padding-top:clamp(44px,5vw,64px)}
-  .sec-head{max-width:760px;margin-bottom:clamp(28px,3.6vw,44px)}
-  .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;
-    text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:14px}
-  .kicker:before{content:"";width:22px;height:1px;background:var(--brand);display:block}
-  .sec-head h2{font-size:clamp(25px,3.3vw,38px);font-weight:800;letter-spacing:-0.045em}
-  .sec-head p{margin-top:14px;font-size:16px;color:var(--body)}
-  .sec-head p b{color:var(--ink)}
-  .sec-alt{background:var(--surface)}
-  .sec-dark{background:var(--surface-2);color:#C6CEDE}
-  .sec-dark h2,.sec-dark h3,.sec-dark b{color:#fff}
-  .sec-dark .kicker{color:#8FA9FF}
-  .sec-dark .kicker:before{background:#8FA9FF}
-
-  /* ---------- diagnostic ---------- */
-  .diag{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);align-items:start}
-  .opts{display:flex;flex-direction:column;gap:10px}
-  .opt{display:flex;gap:14px;align-items:flex-start;text-align:left;padding:18px 18px;border:1px solid var(--line);
-    border-radius:12px;background:#fff;transition:border-color .18s, background .18s, box-shadow .18s;width:100%}
-  .opt:hover{border-color:#BFD0FF;background:#FBFDFF}
-  .opt[aria-selected="true"]{border-color:var(--brand);background:#F7F9FF;box-shadow:0 0 0 3px rgba(43,84,245,.1)}
-  .opt .key{width:30px;height:30px;border-radius:8px;background:var(--surface);color:var(--ink);
-    display:grid;place-items:center;font-weight:800;font-size:13px;flex:none;transition:.18s;font-family:var(--mono)}
-  .opt[aria-selected="true"] .key{background:var(--brand);color:#fff}
-  .opt-t{min-width:0}
-  .opt-t b{display:block;font-size:15.5px;color:var(--ink);letter-spacing:-0.03em;line-height:1.45;font-weight:650}
-  .opt-t span{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
-  .rec{position:sticky;top:92px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:26px;box-shadow:var(--shadow)}
-  .rec-empty{min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
-    gap:12px;color:var(--muted);padding:20px}
-  .rec-empty svg{width:34px;height:34px;color:#B9C2D2}
-  .rec-empty b{color:var(--ink);font-size:16px}
-  .rec-empty p{font-size:13.5px;max-width:22em}
-  .rec-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-  .tag{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:0;
-    padding:4px 9px;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark)}
-  .tag-gray{background:var(--surface);color:var(--muted)}
-  .tag-live{background:#E8F6EF;color:#0A7A55}
-  .rec h3{margin-top:14px;font-size:21px;letter-spacing:-0.04em}
-  .rec .price{display:flex;align-items:baseline;gap:8px;margin-top:12px;padding-bottom:16px;border-bottom:1px solid var(--line-2)}
-  .rec .price b{font-size:30px;letter-spacing:-0.05em}
-  .rec .price span{font-size:13px;color:var(--muted)}
-  .rec dl{display:grid;grid-template-columns:74px 1fr;gap:8px 10px;margin-top:16px;font-size:13.5px}
-  .rec dt{color:var(--muted)}
-  .rec dd{color:var(--ink-2)}
-  .rec ul{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:8px}
-  .rec ul li{display:flex;gap:8px;font-size:13.5px;color:var(--ink-2);align-items:flex-start}
-  .rec ul li svg{width:15px;height:15px;color:var(--ok);margin-top:3px;flex:none}
-  .rec .note{margin-top:14px;font-size:12.5px;color:var(--muted);background:var(--surface);padding:10px 12px;border-radius:8px}
-  .rec .btn{margin-top:18px}
-  @media (max-width:860px){
-    .diag{grid-template-columns:1fr}
-    .rec{position:static}
-  }
-
-  /* ---------- pricing ---------- */
-  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
-  .plan{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
-    border-radius:16px;padding:26px 24px 24px;transition:.2s}
-  .plan:hover{box-shadow:var(--shadow)}
-  .plan.best{background:var(--ink);border-color:var(--ink);color:#C7D0E0;box-shadow:0 30px 60px -34px rgba(11,18,32,.7)}
-  .plan.best h3,.plan.best .amount b{color:#fff}
-  .plan .badge{position:absolute;top:-12px;left:24px;background:var(--brand);color:#fff;font-size:11.5px;font-weight:700;
-    padding:4px 10px;border-radius:999px;letter-spacing:-0.01em}
-  .plan h3{font-size:19px;letter-spacing:-0.03em}
-  .plan .kind{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
-  .plan.best .kind{color:#8E9BB5}
-  .amount{display:flex;align-items:baseline;gap:6px;margin:14px 0 4px}
-  .amount b{font-size:34px;letter-spacing:-0.055em;line-height:1}
-  .amount span{font-size:13px;color:var(--muted)}
-  .plan .for{font-size:13px;color:var(--muted);min-height:36px;margin-top:6px}
-  .plan.best .for{color:#9AA7C0}
-  .plan ul{list-style:none;margin:18px 0 22px;padding-top:16px;border-top:1px solid var(--line-2);display:flex;flex-direction:column;gap:9px;flex:1}
-  .plan.best ul{border-top-color:rgba(255,255,255,.12)}
-  .plan li{display:flex;gap:8px;font-size:13.5px;align-items:flex-start;color:var(--ink-2)}
-  .plan.best li{color:#C7D0E0}
-  .plan li svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--ok)}
-  .plan.best li svg{color:#7FE0B4}
-  .plan li.big{font-weight:650;color:var(--ink)}
-  .plan.best li.big{color:#fff}
-  .fine{margin-top:18px;border:1px solid var(--line);background:#fff;border-radius:12px;padding:16px 18px;
-    display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .fine div{font-size:13px;color:var(--body)}
-  .fine b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
-  .fine small{display:block;margin-top:12px;grid-column:1/-1;color:var(--muted);font-size:12px}
-  @media (max-width:900px){.prices{grid-template-columns:1fr}.plan.best{order:-1}}
-  @media (max-width:700px){.fine{grid-template-columns:1fr}}
-
-  /* ---------- services ---------- */
-  .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;transition:.2s}
-  .card:hover{border-color:#C9D5F2;box-shadow:var(--shadow);transform:translateY(-2px)}
-  .card .ico-lg{width:42px;height:42px;border-radius:11px;background:var(--surface);display:grid;place-items:center;color:var(--brand);margin-bottom:16px}
-  .card .ico-lg svg{width:21px;height:21px}
-  .card h3{font-size:18px;letter-spacing:-0.035em}
-  .card .sub{font-size:11.5px;font-family:var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-top:5px}
-  .card p{margin-top:11px;font-size:14px;color:var(--body)}
-  .card .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-  .card .more{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;font-weight:650;color:var(--brand)}
-  .card .more svg{width:13px;height:13px;transition:transform .18s}
-  .card .more:hover svg{transform:translateX(2px)}
-  .chip{font-size:12px;color:var(--ink-2);background:var(--surface);border-radius:6px;padding:4px 8px;letter-spacing:-0.01em}
-  @media (max-width:760px){.svc{grid-template-columns:1fr}}
-
-  /* ---------- portfolio ---------- */
-  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-  .filter{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;color:var(--ink-2);background:#fff;transition:.18s;letter-spacing:-0.02em}
-  .filter:hover{border-color:#C4D2F5;color:var(--brand)}
-  .filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-  .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .pcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;
-    transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease}
-  .pcard:hover{transform:translateY(-3px);box-shadow:0 26px 50px -30px rgba(11,18,32,.5);border-color:#C9D5F2}
-  .pcard.hide{display:none}
-  .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#E9EDF4;border-bottom:1px solid var(--line-2)}
-  .thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .4s ease}
-  .pcard:hover .thumb img{transform:scale(1.02)}
-  .thumb .badge{position:absolute;left:12px;top:12px;font-size:11px;font-weight:700;padding:4px 9px;border-radius:6px;
-    background:rgba(11,18,32,.82);color:#fff;letter-spacing:-0.01em;backdrop-filter:blur(4px)}
-  .thumb .badge.live{background:#0E9F6E}
-  .pbody{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
-  .pbody .cat{font-size:11px;font-family:var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
-  .pbody h3{font-size:17px;margin-top:6px;letter-spacing:-0.035em}
-  .pbody p{font-size:13.5px;color:var(--body);margin-top:8px;flex:1}
-  .pbody .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-  .pbody .go{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13.5px;font-weight:650;color:var(--brand)}
-  .pbody .go svg{width:14px;height:14px;transition:transform .18s}
-  .pcard:hover .go svg{transform:translate(2px,-2px)}
-  .pcard.wide{grid-column:span 2;flex-direction:row}
-  .pcard.wide .thumb{width:48%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line-2)}
-  .pcard.wide .pbody{justify-content:center}
-  .pcard.wide .pbody p{flex:0}
-  .facts{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:14px}
-  .facts li{display:flex;gap:7px;align-items:flex-start;font-size:12.8px;color:var(--ink-2)}
-  .facts svg{width:14px;height:14px;color:var(--ok);flex:none;margin-top:3px}
-  @media (max-width:980px){.pgrid{grid-template-columns:repeat(2,1fr)}.pcard.wide{grid-column:span 2;flex-direction:column}
-    .pcard.wide .thumb{width:100%;aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line-2)}}
-  @media (max-width:680px){.pgrid{grid-template-columns:1fr}.pcard.wide{grid-column:span 1}}
-
-  /* ---------- trust ---------- */
-  .trust{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,56px);align-items:start}
-  .owner{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:24px;background:rgba(255,255,255,.03)}
-  .owner .row{display:flex;align-items:center;gap:12px}
-  .owner .x{font-weight:800;letter-spacing:.2em;font-size:14px;color:#fff}
-  .owner p{margin-top:14px;font-size:14px;color:#AEB9CD}
-  .owner .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-  .owner .links a{font-size:12.5px;border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;color:#D6DEEE}
-  .owner .links a:hover{border-color:#8FA9FF;color:#fff}
-  .tlist{display:grid;gap:10px}
-  .titem{display:flex;gap:14px;padding:18px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.02)}
-  .titem .n{font-family:var(--mono);font-size:11px;color:#8FA9FF;padding-top:4px}
-  .titem b{display:block;color:#fff;font-size:15px;letter-spacing:-0.03em}
-  .titem p{font-size:13.5px;color:#A7B2C7;margin-top:4px}
-  @media (max-width:880px){.trust{grid-template-columns:1fr}}
-
-  /* ---------- process ---------- */
-  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line)}
-  .step{padding:22px 18px 18px;border-left:1px solid var(--line);position:relative;display:flex;flex-direction:column}
-  .step:first-child{border-left:0;padding-left:0}
-  .step .num{font-family:var(--mono);font-size:11px;color:var(--brand);letter-spacing:.12em}
-  .step h3{font-size:15.5px;margin-top:10px;letter-spacing:-0.035em}
-  .step p{font-size:13px;color:var(--muted);margin-top:7px}
-  .step .when{display:inline-block;margin-top:auto;align-self:flex-start;font-size:11.5px;color:var(--ink-2);background:var(--surface);padding:3px 8px;border-radius:5px;transform:translateY(6px)}
-  @media (max-width:900px){.steps{grid-template-columns:1fr 1fr}.step{border-top:1px solid var(--line);border-left:0;padding:18px 0}
-    .step:nth-child(odd){padding-right:16px}.step:nth-child(2){border-top:1px solid var(--line)}}
-
-  /* ---------- faq ---------- */
-  .faq{max-width:880px;border-top:1px solid var(--line)}
-  .q{border-bottom:1px solid var(--line)}
-  .q>button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 4px;text-align:left}
-  .q>button b{font-size:15.5px;color:var(--ink);font-weight:650;letter-spacing:-0.03em;line-height:1.5}
-  .q>button .plus{width:22px;height:22px;position:relative;flex:none}
-  .q>button .plus:before,.q>button .plus:after{content:"";position:absolute;background:var(--ink);border-radius:2px;transition:transform .2s}
-  .q>button .plus:before{left:4px;right:4px;top:10px;height:2px}
-  .q>button .plus:after{top:4px;bottom:4px;left:10px;width:2px}
-  .q>button[aria-expanded="true"] .plus:after{transform:rotate(90deg);opacity:0}
-  .q .a{max-height:0;overflow:hidden;transition:max-height .3s ease}
-  .q .a p{padding:0 44px 20px 4px;font-size:14px;color:var(--body)}
-  .q .a p b{color:var(--ink)}
-
-  /* ---------- contact ---------- */
-  .contact{background:
-    radial-gradient(800px 400px at 12% 0%, rgba(43,84,245,.18), rgba(43,84,245,0) 65%),
-    var(--surface-2);color:#C6CEDE}
-  .cwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,52px);align-items:start}
-  .contact h2{color:#fff;font-size:clamp(26px,3.4vw,38px);letter-spacing:-0.045em;margin-top:14px}
-  .contact .lead{margin-top:14px;font-size:15.5px;color:#AEB9CD;max-width:28em}
-  .clines{margin-top:26px;display:flex;flex-direction:column;gap:10px}
-  .cline{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid rgba(255,255,255,.13);border-radius:10px;background:rgba(255,255,255,.03)}
-  .cline:hover{border-color:#7E9BFF;background:rgba(255,255,255,.05)}
-  .cline .ic{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);display:grid;place-items:center;color:#9BB4FF;flex:none}
-  .cline .ic svg{width:16px;height:16px}
-  .cline small{display:block;font-size:11.5px;color:#8E9BB5;letter-spacing:.02em}
-  .cline b{display:block;font-size:14.5px;color:#fff;letter-spacing:-0.02em;font-weight:600;margin-top:1px}
-  .contact .fine2{margin-top:18px;font-size:12px;color:#7F8CA6;line-height:1.7}
-  .form{background:#fff;border-radius:16px;padding:clamp(20px,3vw,30px);box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
-  .form h3{font-size:18px;letter-spacing:-0.03em}
-  .form .hint{font-size:12.5px;color:var(--muted);margin-top:5px}
-  .frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .field{display:flex;flex-direction:column;gap:6px;margin-top:14px}
-  .field label{font-size:12.5px;color:var(--ink-2);font-weight:600;letter-spacing:-0.01em}
-  .field label i{color:var(--brand);font-style:normal}
-  .field input,.field select,.field textarea{
-    font:inherit;font-size:14px;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px 12px;
-    background:#fff;width:100%;transition:border-color .15s, box-shadow .15s;letter-spacing:-0.01em;appearance:none}
-  .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%236A7488' stroke-width='1.6'/%3E%3C/svg%3E");
-    background-repeat:no-repeat;background-position:right 12px center;background-size:11px;padding-right:34px}
-  .field textarea{min-height:88px;resize:vertical;line-height:1.6}
-  .field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(43,84,245,.12)}
-  .field input.err,.field select.err,.field textarea.err{border-color:#D94141;box-shadow:0 0 0 3px rgba(217,65,65,.1)}
-  .agree{display:flex;gap:8px;align-items:flex-start;margin-top:16px;font-size:12.5px;color:var(--muted)}
-  .agree input{width:16px;height:16px;margin-top:2px;accent-color:var(--brand);flex:none}
-  .form .btn{margin-top:16px}
-  .form-note{margin-top:10px;font-size:12px;color:var(--muted);text-align:center}
-  .sent{display:none;margin-top:16px;border:1px solid #CBE8DA;background:#F3FBF7;border-radius:10px;padding:14px 16px}
-  .sent.on{display:block}
-  .sent b{display:block;color:#0A7A55;font-size:14px}
-  .sent p{font-size:12.5px;color:#3E6A58;margin-top:4px;word-break:break-all}
-  .sent .acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-  .sent .acts button,.sent .acts a{font-size:12.5px;border:1px solid #B9DCCB;border-radius:6px;padding:6px 10px;color:#0A7A55;background:#fff}
-  @media (max-width:880px){.cwrap{grid-template-columns:1fr}.frow{grid-template-columns:1fr}}
-
-  /* ---------- footer ---------- */
-  footer{background:#070C16;color:#7E8AA1;padding:40px 0 34px;font-size:12.5px;line-height:1.8}
-  footer .cols{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
-  footer b{color:#fff;letter-spacing:.16em;font-size:13px}
-  footer .fnav{display:flex;gap:14px;flex-wrap:wrap}
-  footer .fnav a:hover{color:#fff}
-  footer .biz{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.09);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#6B7790}
-  footer .oper{margin-top:12px;color:#8C98AE}
-  footer .oper b{letter-spacing:0;font-size:12.5px;color:#C3CCDC;font-weight:600}
-
-  /* reveal */
-  .rise{opacity:1;transform:none}
-  @media (prefers-reduced-motion:no-preference){
-    .js .rise{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.7,.2,1), transform .6s cubic-bezier(.2,.7,.2,1)}
-    .js .rise.on{opacity:1;transform:none}
-  }
-</style>
 </head>
 <body>
-
-<header id="top">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-head" id="siteHead">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="홈메이커 홈">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M4 12.4 12 5l8 7.4V20H4z" stroke="#6C8EFF" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.5 20v-5h5v5" stroke="#6C8EFF" stroke-width="1.9"/></svg>
-      </span>
-      <span class="brand-txt"><b>HOMEMAKER</b><span>홈메이커</span></span>
-    </a>
+      <a class="brand" href="index.html" aria-label="홈메이커 홈">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.4 12 5l8 7.4V20H4z" stroke="#6C8EFF" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.5 20v-5h5v5" stroke="#6C8EFF" stroke-width="1.9"/></svg></span>
+        <span class="brand-txt"><b>HOMEMAKER</b><span>홈메이커</span></span>
+      </a>
     <nav class="menu" aria-label="주요 메뉴">
-      <a href="#pricing">제작 방식·가격</a>
-      <a href="#services">기능·확장</a>
-      <a href="server.html">서버구축</a>
-      <a href="#portfolio">포트폴리오</a>
-      <a href="#process">진행 절차</a>
-      <a href="#contact">무료 진단</a>
+      <div class="mi has-sub">
+        <button class="mi-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="sub-make">제작 방식 <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="sub" id="sub-make" role="group" aria-label="제작 방식 하위 메뉴">
+          <a href="standard.html"><b>실속·스탠다드</b><span>25~50만 원 · 5~10페이지</span></a>
+          <a href="custom.html"><b>AI + 커스텀 맞춤</b><span>100만 원부터 · 디자인·기능 맞춤</span></a>
+          <a href="global.html"><b>국·영문 B2B 기업형</b><span>수출 기업 · KR/EN 동시 구축</span></a>
+          <a href="corporate.html"><b>기업 홈페이지 리뉴얼</b><span>주소·검색 기록 그대로</span></a>
+        </div>
+      </div>
+      <div class="mi has-sub">
+        <button class="mi-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="sub-grow">기능 · 확장 <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="sub" id="sub-grow" role="group" aria-label="기능 · 확장 하위 메뉴">
+          <a href="server.html"><b>서버구축 · 기능 확장</b><span>견적·예약·카탈로그 자동화</span></a>
+          <a href="ai-contents.html"><b>AI 검색 콘텐츠</b><span>ChatGPT·네이버 노출 구조</span></a>
+          <a href="care.html"><b>유지보수 플랜</b><span>오픈 후 월 단위 관리</span></a>
+        </div>
+      </div>
+      <a class="mi-link" href="pricing.html">제작 비용</a>
+      <a class="mi-link" href="portfolio.html">포트폴리오</a>
+      <a class="mi-link" href="process.html">진행 절차 · FAQ</a>
     </nav>
     <div class="head-cta">
       <a class="tel" href="tel:01085282436">010-8528-2436</a>
-      <a class="btn btn-primary btn-sm" href="#contact">무료 진단 신청</a>
-      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span></button>
+      <a class="btn btn-primary btn-sm" href="contact.html">무료 진단 신청</a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <div class="wrap">
-      <a href="#pricing">제작 방식·가격</a>
-      <a href="#services">기능·확장</a>
-      <a href="server.html">서버구축</a>
-      <a href="#portfolio">포트폴리오</a>
-      <a href="#process">진행 절차</a>
-      <a href="#contact">무료 진단</a>
-      <a href="tel:01085282436" style="color:var(--brand);font-weight:650">전화 상담 010-8528-2436</a>
+      <div class="mgroup">
+        <button class="mgroup-btn" type="button" aria-expanded="false">제작 방식 <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="mgroup-panel">
+          <a href="standard.html">실속·스탠다드</a>
+          <a href="custom.html">AI + 커스텀 맞춤</a>
+          <a href="global.html">국·영문 B2B 기업형</a>
+          <a href="corporate.html">기업 홈페이지 리뉴얼</a>
+        </div>
+      </div>
+      <div class="mgroup">
+        <button class="mgroup-btn" type="button" aria-expanded="false">기능 · 확장 <svg viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5 6 6.5l5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="mgroup-panel">
+          <a href="server.html">서버구축 · 기능 확장</a>
+          <a href="ai-contents.html">AI 검색 콘텐츠</a>
+          <a href="care.html">유지보수 플랜</a>
+        </div>
+      </div>
+      <a class="mlink" href="pricing.html">제작 비용</a>
+      <a class="mlink" href="portfolio.html">포트폴리오</a>
+      <a class="mlink" href="process.html">진행 절차 · FAQ</a>
+      <div class="mcta">
+        <a class="btn btn-primary" href="contact.html">무료 진단 신청</a>
+      </div>
+      <p class="mtel">전화 상담 <a href="tel:01085282436">010-8528-2436</a> · 평일 09:00~20:00</p>
     </div>
   </div>
 </header>
+<main id="main">
 
-<!-- ================= HERO ================= -->
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
@@ -447,15 +88,15 @@
       <h1>월 호스팅비 <em>0원</em>,<br>25년 경영자 눈높이로<br>만드는 기업·매장 홈페이지</h1>
       <p class="hero-sub">도메인 값만 내면 됩니다. 기획부터 디자인·개발·검색 등록까지 한 번에. <b>회사를 25년 운영해 온 대표가 직접 상대</b>하고, 초안을 먼저 보여 드립니다.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#contact">무료 진단 신청
-          <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <a class="btn btn-primary btn-lg" href="contact.html">무료 진단 신청
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a class="btn btn-ghost" href="#portfolio">포트폴리오 5개 보기</a>
+        <a class="btn btn-ghost btn-lg" href="standard.html">제작 방식 보기</a>
       </div>
       <p class="hero-note">
-        <span><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>상담·견적 무료</span>
-        <span><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>초안 먼저 확인</span>
-        <span><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>소유권 100% 인계</span>
+        <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>상담·견적 무료</span>
+        <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>초안 먼저 확인</span>
+        <span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>소유권 100&#37; 인계</span>
       </p>
     </div>
 
@@ -465,7 +106,7 @@
           <span class="dots"><i></i><i></i><i></i></span>
           <span class="url">rotcwatch.com</span>
         </div>
-        <img src="assets/rotcwatch-preview.jpg" alt="홈메이커가 만들어 운영 중인 R-Watch 홈페이지 화면" width="1600" height="828" fetchpriority="high">
+        <img src="assets/rotcwatch-preview.jpg" alt="" width="1600" height="828" fetchpriority="high">
       </div>
       <div class="float float-b">
         <span class="ico"><svg viewBox="0 0 20 20" fill="none"><path d="M10 2.5v15M5.5 7 10 2.5 14.5 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -479,58 +120,49 @@
   </div>
 </section>
 
-<!-- ================= METRICS ================= -->
 <div class="metrics">
   <div class="wrap">
     <div class="metric"><b>25년<em>+</em></b><span>제조·B2B 기업 경영</span></div>
     <div class="metric"><b>0원</b><span>월 서버·호스팅 비용</span></div>
     <div class="metric"><b>3~7일</b><span>평균 제작·오픈 기간</span></div>
-    <div class="metric"><b>100%</b><span>소유권·관리자 인계</span></div>
+    <div class="metric"><b>100&#37;</b><span>소유권·관리자 인계</span></div>
   </div>
 </div>
 
-<!-- ================= DIAGNOSTIC ================= -->
+<!-- 1분 진단 -->
 <section class="sec" id="diagnose">
   <div class="wrap">
     <div class="sec-head rise">
-      <span class="kicker">1분 방식 선택</span>
+      <span class="kicker">1분 방식 찾기</span>
       <h2>지금 상황에 가장 가까운 것을 눌러 보세요</h2>
-      <p>네 가지 중 하나만 고르면 <b>범위·기간·가격</b>을 바로 정리해 드립니다. 선택한 내용은 상담 신청서에 그대로 담깁니다.</p>
+      <p>네 가지 중 하나만 고르면 <b>범위·기간·가격</b>을 정리해 둔 페이지로 바로 이동합니다. 애매하면 <a href="contact.html" style="color:var(--brand);font-weight:650">무료 진단</a>으로 오셔도 됩니다.</p>
     </div>
-
-    <div class="diag">
-      <div class="opts" role="tablist" aria-label="제작 방식 선택">
-        <button class="opt" role="tab" aria-selected="false" data-key="A">
-          <span class="key">A</span>
-          <span class="opt-t"><b>회사·매장 홈페이지를 처음 만들어요</b><span>5~10페이지로 빠르게 시작하고 싶어요</span></span>
-        </button>
-        <button class="opt" role="tab" aria-selected="false" data-key="B">
-          <span class="key">B</span>
-          <span class="opt-t"><b>오래된 사이트를 깔끔하게 리뉴얼하고 싶어요</b><span>주소는 그대로, 디자인과 내용을 새로</span></span>
-        </button>
-        <button class="opt" role="tab" aria-selected="false" data-key="C">
-          <span class="key">C</span>
-          <span class="opt-t"><b>견적·예약·카탈로그 기능을 붙이고 싶어요</b><span>단순 소개가 아니라 실제로 일을 처리하는 사이트</span></span>
-        </button>
-        <button class="opt" role="tab" aria-selected="false" data-key="D">
-          <span class="key">D</span>
-          <span class="opt-t"><b>해외 바이어용 국·영문 B2B 사이트가 필요해요</b><span>국문과 영문을 한 번에, 수출용 스펙·인증 중심</span></span>
-        </button>
-      </div>
-
-      <div class="rec" id="rec" aria-live="polite">
-        <div class="rec-empty" id="recEmpty">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M4 15.5 14.5 5l4.5 4.5L8.5 20H4v-4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.5 7 17 11.5" stroke="currentColor" stroke-width="1.6"/></svg>
-          <b>왼쪽에서 하나를 선택해 주세요</b>
-          <p>선택하면 추천 구성과 예상 기간, 가격이 이 카드에 나타납니다.</p>
-        </div>
-        <div id="recBody" hidden></div>
-      </div>
+    <div class="opts rise" style="max-width:860px">
+      <a class="opt" href="standard.html">
+        <span class="key">A</span>
+        <span class="opt-t"><b>회사·매장 홈페이지를 처음 만들어요</b><span>5~10페이지로 빠르게 시작하고 싶어요 · 25~50만 원</span></span>
+        <svg class="go-ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="opt" href="corporate.html">
+        <span class="key">B</span>
+        <span class="opt-t"><b>오래된 사이트를 깔끔하게 리뉴얼하고 싶어요</b><span>주소는 그대로, 디자인과 내용을 새로 · 50만 원부터</span></span>
+        <svg class="go-ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="opt" href="server.html">
+        <span class="key">C</span>
+        <span class="opt-t"><b>견적·예약·카탈로그 기능을 붙이고 싶어요</b><span>단순 소개가 아니라 실제로 일을 처리하는 사이트</span></span>
+        <svg class="go-ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="opt" href="global.html">
+        <span class="key">D</span>
+        <span class="opt-t"><b>해외 바이어용 국·영문 B2B 사이트가 필요해요</b><span>국문과 영문을 한 번에, 수출용 스펙·인증 중심 · 100만 원</span></span>
+        <svg class="go-ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ================= PRICING ================= -->
+<!-- 가격 요약 -->
 <section class="sec sec-alt" id="pricing">
   <div class="wrap">
     <div class="sec-head rise">
@@ -538,218 +170,167 @@
       <h2>세 가지 가격, 숨은 비용 없이</h2>
       <p>모두 <b>기획·디자인·개발·반응형·검색 기본 설정</b>을 포함합니다. 서버·호스팅은 월 0원, 도메인은 실비(연 2만 원대)만 별도입니다.</p>
     </div>
-
-    <div class="prices rise">
-      <article class="plan">
-        <span class="kind">Light</span>
-        <h3>라이트</h3>
-        <div class="amount"><b>25만</b><span>원</span></div>
-        <p class="for">처음 만드는 회사·매장, 명함처럼 쓸 홈페이지</p>
-        <ul>
-          <li class="big"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5페이지 내외</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>PC·모바일 반응형</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>기본 문의 폼·전화 연결</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>도메인 연결·무료 호스팅 세팅</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>3~5일</li>
-        </ul>
-        <a class="btn btn-ghost btn-block" href="#contact" data-plan="라이트 25만 원">라이트로 상담</a>
-      </article>
-
-      <article class="plan best">
-        <span class="badge">가장 많이 선택</span>
-        <span class="kind">Standard</span>
-        <h3>스탠다드</h3>
-        <div class="amount"><b>50만</b><span>원</span></div>
-        <p class="for">회사를 제대로 보여 줘야 하는 기업·매장</p>
-        <ul>
-          <li class="big"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>10페이지 내외</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>업종 맞춤 기획·카피</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>회사 메일 수신 세팅 <span style="opacity:.7">(contact@회사도메인)</span></li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>검색 등록·AI 노출 기본 구조</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>5~7일</li>
-        </ul>
-        <a class="btn btn-primary btn-block" href="#contact" data-plan="스탠다드 50만 원">스탠다드로 상담</a>
-      </article>
-
-      <article class="plan">
-        <span class="kind">Premium</span>
-        <h3>프리미엄</h3>
-        <div class="amount"><b>100만</b><span>원</span></div>
-        <p class="for">국·영문 B2B, 또는 기능이 붙는 사이트</p>
-        <ul>
-          <li class="big"><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>국·영문 동시 구축 <span style="opacity:.7">[KR / EN]</span></li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>또는 견적 계산기·예약·카탈로그</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>외부 기능(서버구축) 연동</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><a href="server.html" style="text-decoration:underline;text-underline-offset:3px">서버구축 안내 보기</a></li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>제품·스펙·인증 페이지 설계</li>
-          <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1~2주</li>
-        </ul>
-        <a class="btn btn-ghost btn-block" href="#contact" data-plan="프리미엄 100만 원">프리미엄으로 상담</a>
-      </article>
+    <div class="price-rows rise">
+      <a class="prow" href="standard.html">
+        <span class="pn"><b>라이트</b><span>Light · 5페이지 내외</span></span>
+        <span class="pd">처음 만드는 회사·매장. 명함처럼 쓸 홈페이지. 3~5일.</span>
+        <span class="pp">25만<small>원</small></span>
+      </a>
+      <a class="prow" href="standard.html">
+        <span class="pn"><b>스탠다드</b><span>Standard · 10페이지 내외</span></span>
+        <span class="pd">회사를 제대로 보여 줘야 하는 기업·매장. 업종 맞춤 기획·메일 세팅. 5~7일.</span>
+        <span class="pp">50만<small>원</small></span>
+      </a>
+      <a class="prow" href="custom.html">
+        <span class="pn"><b>프리미엄</b><span>Premium · 10~20페이지</span></span>
+        <span class="pd">국·영문 B2B, 또는 커스텀 디자인·기능이 붙는 사이트. 1~2주.</span>
+        <span class="pp">100만<small>원~</small></span>
+      </a>
     </div>
-
-    <div class="fine rise">
-      <div><b>호스팅비 월 0원</b>GitHub Pages 등 정적 호스팅 기준. 서버 기능이 필요한 경우에만 별도 비용을 미리 알려 드립니다.</div>
-      <div><b>도메인은 실비</b>연 2만 원대. 고객 명의로 등록하며, 대행 수수료를 붙이지 않습니다.</div>
-      <div><b>소유권 100% 고객</b>코드·계정·도메인·관리자 권한을 모두 넘겨 드립니다.</div>
-      <small>표기 금액은 제작비 기준이며 부가세는 별도입니다. 페이지 수·기능 범위가 크게 달라지면 상담 후 확정하며, 확정한 견적은 진행 중에 바꾸지 않습니다.</small>
+    <div class="rise" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:18px">
+      <p class="text-sm text-muted">표기 금액은 제작비 기준이며 부가세는 별도입니다. 호스팅 월 0원 · 도메인 실비 · 소유권 100&#37; 인계.</p>
+      <a class="link-more" href="pricing.html">가격표·비교표 전체 보기 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
 </section>
 
-<!-- ================= SERVICES ================= -->
-<section class="sec" id="services">
+<!-- 제작 방식 -->
+<section class="sec" id="make">
+  <div class="wrap">
+    <div class="sec-head rise">
+      <span class="kicker">제작 방식</span>
+      <h2>네 가지 방식, 필요한 만큼만</h2>
+      <p>같은 홈페이지라도 목적이 다릅니다. <b>처음 만드는 사이트</b>인지, <b>바이어를 만나는 사이트</b>인지, <b>오래된 사이트를 다시 세우는 것</b>인지에 따라 방식이 달라집니다.</p>
+    </div>
+    <div class="grid g4 rise">
+      <a class="card hoverable" href="standard.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 12h16.4M12 3.6c2.4 2.4 3.6 5.3 3.6 8.4S14.4 18 12 20.4C9.6 18 8.4 15.1 8.4 12S9.6 6 12 3.6Z" stroke="currentColor" stroke-width="1.5"/></svg></div>
+        <h3>실속·스탠다드</h3>
+        <p class="sub">25~50만 원</p>
+        <p>5~10페이지. 기획·디자인·개발·검색 기본 설정까지. 가장 많이 선택하는 시작점입니다.</p>
+        <div class="chips"><span class="chip">3~7일</span><span class="chip">반응형</span><span class="chip">문의 폼</span></div>
+        <span class="link-more">자세히 보기 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card hoverable" href="custom.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><path d="M12 3.2l1.9 5.4 5.4 1.9-5.4 1.9L12 17.8l-1.9-5.4L4.7 10.5l5.4-1.9L12 3.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <h3>AI + 커스텀 맞춤</h3>
+        <p class="sub">100만 원부터</p>
+        <p>브랜드 톤에 맞춘 화면 설계. AI 초안을 사람이 다듬어 다른 사이트와 다른 인상을 만듭니다.</p>
+        <div class="chips"><span class="chip">커스텀 디자인</span><span class="chip">카피라이팅</span></div>
+        <span class="link-more">자세히 보기 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card hoverable" href="global.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 12h16.4M12 3.6c2.4 2.4 3.6 5.3 3.6 8.4S14.4 18 12 20.4C9.6 18 8.4 15.1 8.4 12S9.6 6 12 3.6Z" stroke="currentColor" stroke-width="1.5"/></svg></div>
+        <h3>국·영문 B2B 기업형</h3>
+        <p class="sub">100만 원</p>
+        <p>수출 기업의 영문 사이트를 국문과 동시에. 스펙·인증·납기·MOQ 순서로 바이어가 읽게 만듭니다.</p>
+        <div class="chips"><span class="chip">KR / EN</span><span class="chip">카탈로그</span></div>
+        <span class="link-more">자세히 보기 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card hoverable" href="corporate.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><path d="M4 15.5 14.5 5l4.5 4.5L8.5 20H4v-4.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12.5 7 17 11.5" stroke="currentColor" stroke-width="1.7"/></svg></div>
+        <h3>기업 홈페이지 리뉴얼</h3>
+        <p class="sub">50만 원부터</p>
+        <p>주소와 검색 기록은 그대로, 인상과 구조를 새로. 10년 된 사이트를 다시 세우는 작업입니다.</p>
+        <div class="chips"><span class="chip">주소 유지</span><span class="chip">콘텐츠 이전</span></div>
+        <span class="link-more">자세히 보기 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 확장 서비스 -->
+<section class="sec sec-alt" id="services">
   <div class="wrap">
     <div class="sec-head rise">
       <span class="kicker">제작 이후까지</span>
       <h2>사이트를 열고 끝내지 않습니다</h2>
-      <p>홈페이지는 시작점입니다. <b>영문 바이어 대응, 실제 업무를 처리하는 기능, AI 검색 노출, 오픈 후 관리</b>까지 이어서 맡을 수 있습니다.</p>
+      <p>홈페이지는 시작점입니다. <b>실제 업무를 처리하는 기능, AI 검색 노출, 오픈 후 관리</b>까지 이어서 맡을 수 있습니다.</p>
     </div>
-
-    <div class="svc rise">
-      <article class="card">
-        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 12h16.4M12 3.6c2.4 2.4 3.6 5.3 3.6 8.4S14.4 18 12 20.4C9.6 18 8.4 15.1 8.4 12S9.6 6 12 3.6Z" stroke="currentColor" stroke-width="1.5"/></svg></div>
-        <h3>국·영문 B2B 기업형</h3>
-        <p class="sub">Global B2B</p>
-        <p>25년 해외비즈니스·제조 경험으로 영문 사이트를 국문과 <b>동시에</b> 만듭니다. 바이어가 실제로 확인하는 스펙·인증·납기·MOQ 순서로 구성하고, 영문 문의와 카탈로그 PDF까지 연결합니다.</p>
-        <div class="chips"><span class="chip">[KR / EN] 전환</span><span class="chip">제품 스펙표</span><span class="chip">인증·수출 이력</span><span class="chip">바이어 문의 폼</span></div>
-      </article>
-
-      <article class="card">
-        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 20.5h8M12 17v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m8 10 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>서버구축 · 맞춤 기능</h3>
+    <div class="grid g3 rise">
+      <a class="card hoverable" href="server.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><rect x="3" y="4" width="18" height="6.4" rx="1.8" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13.6" width="18" height="6.4" rx="1.8" stroke="currentColor" stroke-width="1.7"/><path d="M7 7.2h.01M7 16.8h.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        <h3>서버구축 · 기능 확장</h3>
         <p class="sub">Server &amp; Automation</p>
-        <p>소개만 하는 사이트에서 <b>일을 처리하는 사이트</b>로. 자동 견적 접수, PDF·메일 발송, 예약·상담 캘린더, 제품 카탈로그 검색, Google 시트·메일 자동화를 붙입니다. 소규모는 무료 범위에서 월 0원으로 설계합니다.</p>
-        <div class="chips"><span class="chip">자동 견적함</span><span class="chip">예약 캘린더</span><span class="chip">카탈로그 검색</span><span class="chip">시트·메일 자동화</span></div>
-        <a class="more" href="server.html">서버구축 안내 자세히 보기
-          <svg viewBox="0 0 16 16" fill="none"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </article>
-
-      <article class="card">
-        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none"><path d="M11 4.5h2M12 4.5v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="5" y="7.5" width="14" height="12" rx="3" stroke="currentColor" stroke-width="1.7"/><circle cx="9.3" cy="13" r="1.2" fill="currentColor"/><circle cx="14.7" cy="13" r="1.2" fill="currentColor"/><path d="M9 16.4h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
-        <h3>AI 검색·콘텐츠</h3>
+        <p>자동 견적 접수, PDF·메일 발송, 예약 캘린더, 카탈로그 검색, 시트·메일 자동화를 붙입니다. 소규모는 무료 범위에서 월 0원으로 설계합니다.</p>
+        <span class="link-more">서버구축 안내 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card hoverable" href="ai-contents.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><circle cx="11" cy="11" r="6.4" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <h3>AI 검색 콘텐츠</h3>
         <p class="sub">AI Marketing</p>
-        <p>ChatGPT·퍼플렉시티·네이버·구글에서 <b>회사가 답으로 나오도록</b> 구조를 세팅합니다. 칼럼·게시판·FAQ를 검색이 읽기 좋은 형태로 정리하고, 업종 키워드로 첫 글을 함께 씁니다.</p>
-        <div class="chips"><span class="chip">검색 등록</span><span class="chip">AI 노출 구조</span><span class="chip">칼럼·게시판</span><span class="chip">키워드 설계</span></div>
-      </article>
-
-      <article class="card">
-        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.6 19.5 7v5.6c0 4.2-3 7-7.5 8.4-4.5-1.4-7.5-4.2-7.5-8.4V7L12 3.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.4 10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3>유지보수 구독</h3>
+        <p>ChatGPT·퍼플렉시티·네이버에서 회사가 답으로 나오도록 구조를 세팅합니다. 칼럼·Q&amp;A를 검색이 읽기 좋은 형태로 정리합니다.</p>
+        <span class="link-more">AI 노출 구조 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="card hoverable" href="care.html">
+        <div class="ico-lg"><svg viewBox="0 0 24 24" fill="none" width="21" height="21" aria-hidden="true"><path d="M12 3.6 19.5 7v5.6c0 4.2-3 7-7.5 8.4-4.5-1.4-7.5-4.2-7.5-8.4V7L12 3.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.4 10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>유지보수 플랜</h3>
         <p class="sub">Care Plan</p>
-        <p>오픈 후 <b>월 단위 수정·점검</b> 플랜입니다. 문구·사진·가격 변경, 링크 점검, 백업, 보안 업데이트를 정해진 횟수 안에서 처리합니다. 필요할 때만 쓰는 건별 수정도 가능합니다.</p>
-        <div class="chips"><span class="chip">월 수정 요청</span><span class="chip">정기 점검</span><span class="chip">백업</span><span class="chip">건별 수정</span></div>
-      </article>
+        <p>오픈 후 월 단위 수정·점검. 문구·사진·가격 변경, 링크 점검, 백업, 보안 업데이트를 정해진 횟수 안에서 처리합니다.</p>
+        <span class="link-more">케어 플랜 보기 <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ================= PORTFOLIO ================= -->
-<section class="sec sec-alt" id="portfolio">
+<!-- 포트폴리오 미리보기 -->
+<section class="sec" id="portfolio">
   <div class="wrap">
     <div class="sec-head rise">
       <span class="kicker">포트폴리오</span>
       <h2>말보다 화면으로 확인하세요</h2>
-      <p>실제 운영 중인 사이트 1곳과 <b>업종별 리뉴얼 시안 4종</b>입니다. 카드를 누르면 완성된 사이트가 그대로 열리고, 시안은 예약·국영문 전환 같은 기능까지 직접 눌러 볼 수 있습니다.</p>
+      <p>실제 운영 중인 사이트 1곳과 <b>업종별 시안 4종</b>. 카드를 누르면 완성된 화면을 그대로 볼 수 있습니다.</p>
     </div>
-
-    <div class="filters rise" role="group" aria-label="포트폴리오 분류">
-      <button class="filter" aria-pressed="true" data-filter="all">전체 <span style="opacity:.55">5</span></button>
-      <button class="filter" aria-pressed="false" data-filter="brand">브랜드·제조</button>
-      <button class="filter" aria-pressed="false" data-filter="realty">부동산·금융</button>
-      <button class="filter" aria-pressed="false" data-filter="consulting">컨설팅·B2B</button>
-      <button class="filter" aria-pressed="false" data-filter="medical">메디컬·의료</button>
-    </div>
-
-    <div class="pgrid" id="pgrid">
-      <article class="pcard wide" data-cat="brand">
-        <a class="thumb" href="https://rotcwatch.com" target="_blank" rel="noopener" aria-label="R-Watch 실제 사이트 열기">
+    <div class="pgrid rise">
+      <article class="pcard" data-cat="brand">
+        <a class="thumb" href="portfolio.html" aria-label="R-Watch 포트폴리오 상세">
           <img src="assets/rotcwatch-preview.jpg" alt="R-Watch 홈페이지 메인 화면" loading="lazy" width="1600" height="828">
           <span class="badge live">실제 운영 중</span>
         </a>
         <div class="pbody">
           <span class="cat">Brand · Manufacturing</span>
-          <h3>R-Watch — ROTC 공식 시계</h3>
-          <p>(주)SWC의 ROTC 공식 시계 브랜드 사이트. 3개 제품 라인의 스펙과 조작기 안내를 한 화면에 담고, 상담 전화를 전 구간에 붙였습니다. <b>직접 만들고 지금도 운영 중</b>인 사이트입니다.</p>
-          <ul class="facts">
-            <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>제품 라인 3종 · 조작기 안내</li>
-            <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>상담 전화 전 구간 연결</li>
-            <li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>정적 호스팅으로 월 0원 운영</li>
-          </ul>
-          <div class="meta"><span class="chip">브랜드 사이트</span><span class="chip">제품 라인 3종</span><span class="chip">월 호스팅 0원</span></div>
-          <a class="go" href="https://rotcwatch.com" target="_blank" rel="noopener">rotcwatch.com 열기
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <h3><a href="portfolio.html">R-Watch — ROTC 공식 시계</a></h3>
+          <p>(주)SWC의 ROTC 공식 시계 브랜드 사이트. 3개 제품 라인의 스펙과 조작기 안내를 담고, 상담 전화를 전 구간에 붙였습니다. 직접 만들고 지금도 운영 중입니다.</p>
+          <div class="meta"><span class="chip">브랜드 사이트</span><span class="chip">월 호스팅 0원</span></div>
+          <a class="go" href="portfolio.html">포트폴리오에서 보기
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </article>
-
-      <article class="pcard" data-cat="realty">
-        <a class="thumb" href="samples/brothers-realty.html" aria-label="브라더스 부동산중개법인 시안 열기">
-          <img src="assets/thumb-brothers.jpg" alt="브라더스 부동산중개법인 홈페이지 시안 미리보기" loading="lazy" width="1200" height="750">
-          <span class="badge">포트폴리오 시안</span>
-        </a>
-        <div class="pbody">
-          <span class="cat">Realty · Finance</span>
-          <h3>브라더스 부동산중개법인</h3>
-          <p>기업·공장, 병원 개원, 경매, 수익형 자산 4개 분야를 한 장에 정리한 B2B 부동산 사이트. 상담 동선과 오시는 길을 앞에 두었습니다.</p>
-          <div class="meta"><span class="chip">4대 사업 분야</span><span class="chip">상담형</span></div>
-          <a class="go" href="samples/brothers-realty.html">시안 보기
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </article>
-
-      <article class="pcard" data-cat="consulting">
-        <a class="thumb" href="samples/consulting.html" aria-label="젠트라 기업컨설팅 시안 열기">
-          <img src="assets/thumb-consulting.jpg" alt="젠트라 기업컨설팅 홈페이지 시안 미리보기" loading="lazy" width="1200" height="750">
-          <span class="badge">포트폴리오 시안</span>
-        </a>
-        <div class="pbody">
-          <span class="cat">Consulting · B2B</span>
-          <h3>젠트라 기업컨설팅 · GFC 법인자문</h3>
-          <p>법인 보험·GFC 자문과 M&amp;A, 가업승계를 다루는 전문가 조직 사이트. 6개 전문 파트와 상담 절차를 신뢰 중심으로 구성했습니다.</p>
-          <div class="meta"><span class="chip">전문가 조직</span><span class="chip">법인 자문</span></div>
-          <a class="go" href="samples/consulting.html">시안 보기
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </article>
-
       <article class="pcard" data-cat="brand">
-        <a class="thumb" href="samples/b2b-global.html" aria-label="한빛정밀 국영문 B2B 시안 열기">
-          <img src="assets/thumb-b2b.jpg" alt="한빛정밀 국·영문 B2B 홈페이지 시안 미리보기" loading="lazy" width="1200" height="750">
+        <a class="thumb" href="portfolio.html" aria-label="한빛정밀 국영문 B2B 시안">
+          <img src="assets/thumb-b2b.jpg" alt="한빛정밀 국·영문 B2B 홈페이지 시안" loading="lazy" width="1200" height="750">
           <span class="badge">포트폴리오 시안</span>
         </a>
         <div class="pbody">
           <span class="cat">Manufacturing · Export</span>
-          <h3>한빛정밀 — 국·영문 B2B</h3>
-          <p>정밀 가공 부품 수출 기업 사이트. <b>[KR / EN]</b> 버튼으로 모든 문구·스펙이 전환되고, 바이어용 인증·설비·견적 동선을 담았습니다.</p>
-          <div class="meta"><span class="chip">KR / EN 전환</span><span class="chip">스펙·인증</span></div>
-          <a class="go" href="samples/b2b-global.html">시안 보기
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <h3><a href="portfolio.html">한빛정밀 — 국·영문 B2B</a></h3>
+          <p>수출 제조 기업 사이트. [KR / EN] 버튼으로 모든 문구·스펙이 전환됩니다.</p>
+          <a class="go" href="portfolio.html">포트폴리오에서 보기
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </article>
-
       <article class="pcard" data-cat="medical">
-        <a class="thumb" href="samples/youngil-m.html" aria-label="영일엠 메디컬 기업 시안 열기">
-          <img src="assets/thumb-youngil.jpg" alt="영일엠 척추 전문 메디컬 기업 홈페이지 시안 미리보기" loading="lazy" width="1200" height="750">
+        <a class="thumb" href="portfolio.html" aria-label="영일엠 메디컬 기업 시안">
+          <img src="assets/thumb-youngil.jpg" alt="영일엠 메디컬 기업 홈페이지 시안" loading="lazy" width="1200" height="750">
           <span class="badge">포트폴리오 시안</span>
         </a>
         <div class="pbody">
           <span class="cat">Medical · Device</span>
-          <h3>영일엠 — 척추 전문 메디컬 기업</h3>
-          <p>1993년부터 척추 교정·재활 의료기기를 만들어 온 기업의 리뉴얼 시안. 제품 라인업과 <b>데모·카탈로그 신청</b> 기능을 붙였습니다.</p>
-          <div class="meta"><span class="chip">제품 라인업</span><span class="chip">데모 신청</span></div>
-          <a class="go" href="samples/youngil-m.html">시안 보기
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <h3><a href="portfolio.html">영일엠 — 척추 전문 메디컬</a></h3>
+          <p>1993년부터 이어온 기업의 리뉴얼 시안. 제품 라인업과 데모 신청 기능을 붙였습니다.</p>
+          <a class="go" href="portfolio.html">포트폴리오에서 보기
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </article>
     </div>
-
-    <p style="margin-top:18px;font-size:12.5px;color:var(--muted)">
-      ※ ‘실제 운영 중’ 표시는 현재 운영 중인 사이트, ‘포트폴리오 시안’은 홈메이커가 제작 방향을 보여 드리기 위해 만든 예시 페이지입니다. 시안에 쓰인 기업 정보는 공개 자료를 참고했고, 사진 일부는 연출 컷입니다.
+    <p class="rise" style="margin-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center">
+      <span class="text-sm text-muted">‘실제 운영 중’은 현재 운영 중인 사이트, ‘포트폴리오 시안’은 제작 방향을 보여 드리기 위한 예시입니다.</span>
+      <a class="btn btn-ghost" href="portfolio.html">포트폴리오 5개 전체 보기</a>
     </p>
   </div>
 </section>
 
-<!-- ================= TRUST ================= -->
+<!-- 운영 주체 -->
 <section class="sec sec-dark" id="why">
   <div class="wrap trust">
     <div class="rise">
@@ -772,181 +353,56 @@
         </div>
       </div>
     </div>
-
     <div class="tlist rise">
       <div class="titem"><span class="n">01</span><div><b>현장을 아는 기획</b><p>25년 제조·수출·법인 영업. 홈페이지를 ‘예쁜 소개장’이 아니라 거래로 이어지는 영업 도구로 설계합니다.</p></div></div>
       <div class="titem"><span class="n">02</span><div><b>직접 만들고 운영하는 사이트가 있습니다</b><p>rotcwatch.com을 기획부터 제작·운영까지 직접 맡고 있습니다. 보여 드릴 결과물이 저희 손 안에 있습니다.</p></div></div>
-      <div class="titem"><span class="n">03</span><div><b>AI로 빠르게, 사람이 마무리</b><p>AI 경영혁신파트가 초안을 빠르게 만들고, 대표가 문장과 동선을 직접 검수합니다. 작업 속도와 완성도를 함께 잡습니다.</p></div></div>
-      <div class="titem"><span class="n">04</span><div><b>인계 후에도 혼자 관리할 수 있게</b><p>소유권 100%, 관리자 권한 100%. 수정 방법을 영상으로 정리해 드리고, 필요하면 월 단위로 함께 관리합니다.</p></div></div>
+      <div class="titem"><span class="n">03</span><div><b>AI로 빠르게, 사람이 마무리</b><p>AI 경영혁신파트가 초안을 빠르게 만들고, 대표가 문장과 동선을 직접 검수합니다.</p></div></div>
+      <div class="titem"><span class="n">04</span><div><b>인계 후에도 혼자 관리할 수 있게</b><p>소유권 100&#37;, 관리자 권한 100&#37;. 수정 방법을 영상으로 정리해 드립니다.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- ================= PROCESS ================= -->
-<section class="sec" id="process">
+<section class="cta-band">
   <div class="wrap">
-    <div class="sec-head rise">
-      <span class="kicker">진행 절차</span>
-      <h2>상담부터 오픈까지 5단계</h2>
-      <p>어디까지 진행됐는지 매 단계 알려 드립니다. <b>초안을 보고 결정</b>하니, 처음부터 모든 자료를 준비하지 않으셔도 됩니다.</p>
-    </div>
-    <div class="steps rise">
-      <div class="step"><span class="num">STEP 01</span><h3>무료 진단</h3><p>업종·목적·가진 자료를 확인하고 맞는 방식을 정합니다. 20분 통화면 충분합니다.</p><span class="when">당일</span></div>
-      <div class="step"><span class="num">STEP 02</span><h3>견적·범위 확정</h3><p>페이지 수와 기능을 정리해 견적을 확정합니다. 확정 후에는 금액을 바꾸지 않습니다.</p><span class="when">1일</span></div>
-      <div class="step"><span class="num">STEP 03</span><h3>초안 시안</h3><p>메인 화면 시안으로 방향을 먼저 맞춥니다. 마음에 안 들면 이 단계에서 다시 잡습니다.</p><span class="when">2~3일</span></div>
-      <div class="step"><span class="num">STEP 04</span><h3>제작·수정</h3><p>PC·모바일 전체 페이지를 만들고, 문구·사진·동선을 함께 다듬습니다.</p><span class="when">3~10일</span></div>
-      <div class="step"><span class="num">STEP 05</span><h3>오픈·인계</h3><p>도메인 연결, 검색 등록, 메일 수신 확인 후 소유권·관리자 권한과 사용법 영상을 드립니다.</p><span class="when">1일</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FAQ ================= -->
-<section class="sec sec-alt" id="faq">
-  <div class="wrap">
-    <div class="sec-head rise">
-      <span class="kicker">자주 묻는 질문</span>
-      <h2>계약 전에 확인하실 것들</h2>
-    </div>
-    <div class="faq rise">
-      <div class="q">
-        <button aria-expanded="false"><b>정말 월 호스팅비가 0원인가요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p>네, <b>정적 사이트 기준</b>입니다. GitHub Pages 같은 무료 호스팅에 올리면 서버·호스팅 비용이 월 0원이고, 도메인 유지비(연 2만 원대)만 듭니다. 예약·결제·회원 같은 서버 기능이 필요할 때만 별도 비용이 생기며, 그 전에 금액을 먼저 알려 드립니다.</p></div>
-      </div>
-      <div class="q">
-        <button aria-expanded="false"><b>도메인은 어떻게 등록하나요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p>원하시는 주소를 함께 정한 뒤 <b>고객 명의로</b> 등록합니다. 비용은 등록기관 실비(연 2만 원대)만 받고 대행 수수료를 붙이지 않습니다. 이미 쓰는 도메인이 있으면 그대로 연결합니다.</p></div>
-      </div>
-      <div class="q">
-        <button aria-expanded="false"><b>사이트 소유권은 누구에게 있나요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p><b>100% 고객님 것입니다.</b> 코드, 호스팅 계정, 도메인, 관리자 권한을 모두 인계하고, 직접 수정하는 방법을 영상으로 정리해 드립니다. 다른 업체로 옮기실 때도 아무 제약이 없습니다.</p></div>
-      </div>
-      <div class="q">
-        <button aria-expanded="false"><b>기간은 얼마나 걸리나요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p>라이트 <b>3~5일</b>, 스탠다드 <b>5~7일</b>, 프리미엄 <b>1~2주</b>가 기준입니다. 사진·회사 소개 자료가 준비되어 있을수록 빠르고, 자료가 늦어지면 그만큼 조정됩니다. 급한 오픈 날짜가 있으면 상담 때 말씀해 주세요.</p></div>
-      </div>
-      <div class="q">
-        <button aria-expanded="false"><b>국·영문 사이트는 어떻게 만드나요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p>한 번의 제작으로 <b>국문·영문을 동시에</b> 만듭니다. 상단 [KR / EN] 버튼으로 전환되며, 영문은 번역투가 아니라 바이어가 읽는 순서(제품 → 스펙 → 인증 → 납기 → 문의)로 다시 씁니다. 25년 수출 경험이 여기에 들어갑니다.</p></div>
-      </div>
-      <div class="q">
-        <button aria-expanded="false"><b>오픈 후 수정은 어떻게 하나요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p>직접 수정할 수 있는 구조로 만들고 사용법 영상을 드립니다. 문구·사진·가격 변경 정도는 직접 하실 수 있고, 손이 많이 가는 작업은 <b>월 유지보수 플랜</b>이나 건별 수정으로 맡기실 수 있습니다.</p></div>
-      </div>
-      <div class="q">
-        <button aria-expanded="false"><b>결제와 계약은 어떻게 진행되나요?</b><span class="plus" aria-hidden="true"></span></button>
-        <div class="a"><p>착수금과 잔금으로 나누어 진행하며, 세금계산서를 발행합니다. 표기 금액은 <b>부가세 별도</b>입니다. 계약서에 범위·기간·수정 횟수를 적고 시작합니다.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section class="sec contact" id="contact">
-  <div class="wrap cwrap">
     <div class="rise">
       <span class="kicker">무료 진단 · 문의</span>
       <h2>20분 통화면<br>충분합니다</h2>
-      <p class="lead">업종과 알리고 싶은 것만 알려 주세요. 견적과 일정은 통화 후 바로 정리해 드립니다. 상담과 진단은 무료입니다.</p>
-      <div class="clines">
-        <a class="cline" href="tel:01085282436">
-          <span class="ic"><svg viewBox="0 0 20 20" fill="none"><path d="M5.2 3.5h2.3l1.2 3-1.6 1.2a9.5 9.5 0 0 0 4.2 4.2l1.2-1.6 3 1.2v2.3a1.7 1.7 0 0 1-1.9 1.7A12.6 12.6 0 0 1 3.5 5.4 1.7 1.7 0 0 1 5.2 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
-          <span><small>전화 · 문자</small><b>010-8528-2436</b></span>
-        </a>
-        <a class="cline" href="mailto:dennis.kim@xentra.co.kr?subject=%ED%99%88%EB%A9%94%EC%9D%B4%EC%BB%A4%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98">
-          <span class="ic"><svg viewBox="0 0 20 20" fill="none"><rect x="2.8" y="4.6" width="14.4" height="10.8" rx="1.8" stroke="currentColor" stroke-width="1.6"/><path d="m3.4 5.6 6.6 5 6.6-5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
-          <span><small>이메일</small><b>dennis.kim@xentra.co.kr</b></span>
-        </a>
-        <div class="cline" style="cursor:default">
-          <span class="ic"><svg viewBox="0 0 20 20" fill="none"><path d="M10 17.5s5.6-4.6 5.6-8.6a5.6 5.6 0 1 0-11.2 0c0 4 5.6 8.6 5.6 8.6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="8.9" r="2" stroke="currentColor" stroke-width="1.6"/></svg></span>
-          <span><small>사무실</small><b style="font-size:13.5px;line-height:1.5">성남시 중원구 둔촌대로 400<br>스타우드빌딩 113호</b></span>
-        </div>
+      <p>업종과 알리고 싶은 것만 알려 주세요. 견적과 일정은 통화 후 바로 정리해 드립니다. 상담과 진단은 무료입니다.</p>
+      <div class="acts">
+        <a class="btn btn-primary btn-lg" href="contact.html">무료 진단 신청</a>
+        <a class="btn btn-outline-light btn-lg" href="tel:01085282436">010-8528-2436 전화</a>
       </div>
-      <p class="fine2">평일 09:00 ~ 20:00 · 통화가 어려우시면 문자나 메일 주셔도 됩니다.<br>운영: 젠트라비즈니스파트너스(XENTRA) · AI 경영혁신파트</p>
     </div>
-
-    <form class="form rise" id="inquiry" novalidate>
-      <h3>무료 진단 신청서</h3>
-      <p class="hint">보내 주시면 1영업일 안에 연락드립니다. 부담 없이 현재 상황만 적어 주세요.</p>
-      <div class="frow">
-        <div class="field">
-          <label for="f-name">성함 <i>*</i></label>
-          <input id="f-name" name="name" type="text" placeholder="홍길동" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="f-company">회사·매장명</label>
-          <input id="f-company" name="company" type="text" placeholder="(주)회사명" autocomplete="organization">
-        </div>
-      </div>
-      <div class="frow">
-        <div class="field">
-          <label for="f-phone">연락처 <i>*</i></label>
-          <input id="f-phone" name="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel" required>
-        </div>
-        <div class="field">
-          <label for="f-email">이메일</label>
-          <input id="f-email" name="email" type="email" placeholder="name@company.com" autocomplete="email">
-        </div>
-      </div>
-      <div class="frow">
-        <div class="field">
-          <label for="f-type">관심 분야 <i>*</i></label>
-          <select id="f-type" name="type" required>
-            <option value="">선택해 주세요</option>
-            <option value="A. 첫 홈페이지 (라이트 25만 / 스탠다드 50만)">A. 회사·매장 홈페이지를 처음 만들어요</option>
-            <option value="B. 리뉴얼 (스탠다드 50만)">B. 오래된 사이트를 리뉴얼하고 싶어요</option>
-            <option value="C. 견적·예약·카탈로그 기능 (프리미엄 100만 / 서버구축)">C. 견적·예약·카탈로그 기능이 필요해요</option>
-            <option value="D. 국·영문 B2B (프리미엄 100만)">D. 해외 바이어용 국·영문 사이트가 필요해요</option>
-            <option value="기타 (상담 후 결정)">아직 모르겠어요 / 기타</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="f-budget">예산 범위</label>
-          <select id="f-budget" name="budget">
-            <option value="">선택 안 함</option>
-            <option value="25만 원 (라이트)">25만 원 (라이트)</option>
-            <option value="50만 원 (스탠다드)">50만 원 (스탠다드)</option>
-            <option value="100만 원 (프리미엄)">100만 원 (프리미엄)</option>
-            <option value="100만 원 이상 (기능 확장 포함)">100만 원 이상 (기능 확장 포함)</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="f-msg">지금 상황</label>
-        <textarea id="f-msg" name="message" placeholder="예) 공장 홈페이지가 10년 전 것이라 손봐야 합니다. 제품 사진은 있고, 영문 페이지도 같이 하고 싶습니다."></textarea>
-      </div>
-      <label class="agree"><input type="checkbox" id="f-agree" required> <span>상담을 위한 이름·연락처 수집에 동의합니다. 상담 목적 외에는 쓰지 않습니다.</span></label>
-      <button class="btn btn-primary btn-block" type="submit">무료 진단 신청서 보내기
-        <svg viewBox="0 0 20 20" fill="none"><path d="m3.5 10 13-6-4 13-2.8-5.2L3.5 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-      </button>
-      <p class="form-note">메일 앱이 열리면 내용을 확인하고 보내 주세요. 바로 통화를 원하시면 <a href="tel:01085282436" style="color:var(--brand);font-weight:650">010-8528-2436</a></p>
-      <div class="sent" id="sent" role="status">
-        <b>신청서가 준비되었습니다</b>
-        <p id="sentText"></p>
-        <div class="acts">
-          <a id="sentMail" href="mailto:dennis.kim@xentra.co.kr">메일로 다시 보내기</a>
-          <button type="button" id="copyBtn">내용 복사</button>
-          <a href="tel:01085282436">전화하기</a>
-        </div>
-      </div>
-    </form>
+    <div class="cta-lines rise">
+        <div><span>운영</span><b>젠트라비즈니스파트너스 · AI 경영혁신파트</b></div>
+        <div><span>이메일</span><b>dennis.kim@xentra.co.kr</b></div>
+        <div><span>전화</span><b>010-8528-2436</b></div>
+        <div><span>사무실</span><b>성남시 중원구 둔촌대로 400</b></div>
+        <div><span>상담</span><b>평일 09:00 ~ 20:00</b></div>
+    </div>
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div>
+      <div class="fbrand">
         <b>HOMEMAKER</b> <span style="letter-spacing:0;color:#7E8AA1">· 홈메이커</span>
         <div class="oper">운영: <b>젠트라비즈니스파트너스(XENTRA)</b> · AI 경영혁신파트</div>
       </div>
       <div class="fnav">
-        <a href="#pricing">가격</a>
-        <a href="#services">기능·확장</a>
-        <a href="#portfolio">포트폴리오</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">무료 진단</a>
-        <a href="https://xentra.co.kr" target="_blank" rel="noopener">xentra.co.kr</a>
-        <a href="https://xentra.co.kr/ai" target="_blank" rel="noopener">AI 경영혁신파트</a>
+        <a href="standard.html">실속·스탠다드 25~50만</a>
+        <a href="server.html">서버구축·기능 확장</a>
+        <a href="custom.html">AI+커스텀 맞춤</a>
+        <a href="ai-contents.html">AI 검색 콘텐츠</a>
+        <a href="global.html">국·영문 B2B</a>
+        <a href="care.html">유지보수 플랜</a>
+        <a href="corporate.html">기업 리뉴얼</a>
+        <a href="pricing.html">제작 비용</a>
+        <a href="portfolio.html">포트폴리오</a>
+        <a href="process.html">진행 절차·FAQ</a>
+        <a href="contact.html">무료 진단 신청</a>
       </div>
     </div>
     <div class="biz">
@@ -959,216 +415,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-
-  /* header state + mobile menu */
-  var header = document.querySelector('header');
-  var burger = document.getElementById('burger');
-  var mm = document.getElementById('mobileMenu');
-  function onScroll(){ header.classList.toggle('stuck', window.scrollY > 8); }
-  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
-  burger.addEventListener('click', function(){
-    var open = mm.classList.toggle('open');
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
-  });
-  mm.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ mm.classList.remove('open'); burger.setAttribute('aria-expanded','false'); } });
-
-  /* reveal */
-  var items = document.querySelectorAll('.rise');
-  if('IntersectionObserver' in window){
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } });
-    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
-    items.forEach(function(el){ io.observe(el); });
-  } else { items.forEach(function(el){ el.classList.add('on'); }); }
-
-  /* ---------- 1분 진단 ---------- */
-  var DATA = {
-    A: {
-      tag:'처음 만드는 경우', title:'라이트 25만 원부터 시작하세요',
-      price:'25만 원', priceNote:'스탠다드 50만 원 · 10페이지 내외',
-      rows:[['기간','3~5일'],['페이지','5페이지 내외'],['추천 이유','빠르게, 부담 없이 첫 사이트']],
-      list:['PC·모바일 반응형 디자인','메인 + 회사소개 + 제품/서비스 + 오시는 길 + 문의','문의 폼·전화 버튼 연결','도메인 연결·무료 호스팅 세팅','검색 등록 기본'],
-      note:'회사 소개를 더 자세히, 페이지 10장 안팎이라면 스탠다드 50만 원이 낫습니다.',
-      opt:'A. 첫 홈페이지 (라이트 25만 / 스탠다드 50만)'
-    },
-    B: {
-      tag:'리뉴얼', title:'스탠다드 50만 원으로 다시 세우세요',
-      price:'50만 원', priceNote:'라이트 25만 원과의 차이는 기획·검색·메일',
-      rows:[['기간','5~7일'],['페이지','10페이지 내외'],['추천 이유','기존 주소·검색 기록을 살린 재구축']],
-      list:['업종 맞춤 기획·카피 다시 쓰기','기존 콘텐츠·사진 정리 및 이전','회사 메일 수신 세팅 (contact@회사도메인)','검색 등록·AI 노출 기본 구조','기존 도메인 그대로 연결'],
-      note:'지금 사이트의 주소를 유지하면 검색에 쌓인 기록을 그대로 이어받습니다.',
-      opt:'B. 리뉴얼 (스탠다드 50만)'
-    },
-    C: {
-      tag:'기능 확장', title:'프리미엄 100만 원 + 서버구축',
-      price:'100만 원', priceNote:'기능 범위에 따라 서버 비용 별도',
-      rows:[['기간','1~2주 + 기능 기간'],['페이지','10~20페이지'],['추천 이유','업무가 실제로 줄어드는 사이트']],
-      list:['자동 견적 접수·PDF·메일 발송','예약·상담 캘린더 연동','제품 카탈로그 검색','Google 시트·메일 자동화','소규모는 월 0원 범위부터 설계'],
-      note:'기능은 “한 번에 다”보다 지금 필요한 1~2개부터 붙이는 편이 실패가 적습니다.',
-      opt:'C. 견적·예약·카탈로그 기능 (프리미엄 100만 / 서버구축)'
-    },
-    D: {
-      tag:'국·영문 B2B', title:'프리미엄 100만 원 · 국영문 동시 구축',
-      price:'100만 원', priceNote:'국문+영문 한 번에',
-      rows:[['기간','1~2주'],['페이지','10~15페이지 × 2개 언어'],['추천 이유','바이어가 확인하는 순서로 설계']],
-      list:['[KR / EN] 전환 구조','제품 스펙·인증·납기·MOQ 페이지','영문 카탈로그 PDF·견적 문의','해외 검색 기본 세팅','25년 수출 경험 기반 영문 카피'],
-      note:'영문은 번역이 아니라 다시 쓰는 것입니다. 번역투가 남으면 바이어가 먼저 알아챕니다.',
-      opt:'D. 국·영문 B2B (프리미엄 100만)'
-    }
-  };
-  var opts = document.querySelectorAll('.opt');
-  var recEmpty = document.getElementById('recEmpty');
-  var recBody = document.getElementById('recBody');
-  var current = null;
-
-  function renderRec(key){
-    var d = DATA[key];
-    var lis = d.list.map(function(t){
-      return '<li><svg viewBox="0 0 16 16" fill="none"><path d="m3 8.3 3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>'+t+'</span></li>';
-    }).join('');
-    var dl = d.rows.map(function(r){ return '<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'; }).join('');
-    recBody.innerHTML =
-      '<div class="rec-top"><span class="tag">'+d.tag+'</span><span style="font-size:12px;color:var(--muted)">추천 구성</span></div>'+
-      '<h3>'+d.title+'</h3>'+
-      '<div class="price"><b>'+d.price+'</b><span>'+d.priceNote+'</span></div>'+
-      '<dl>'+dl+'</dl>'+
-      '<ul>'+lis+'</ul>'+
-      '<p class="note">'+d.note+'</p>'+
-      '<button class="btn btn-primary btn-block" type="button" data-pick="'+key+'">이 조건으로 무료 진단 받기'+
-      '<svg viewBox="0 0 20 20" fill="none"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>';
-    recEmpty.hidden = true;
-    recBody.hidden = false;
-  }
-
-  opts.forEach(function(b){
-    b.addEventListener('click', function(){
-      current = b.dataset.key;
-      opts.forEach(function(o){ o.setAttribute('aria-selected', o === b ? 'true' : 'false'); });
-      renderRec(current);
-    });
-  });
-
-  recBody.addEventListener('click', function(e){
-    var t = e.target.closest('[data-pick]');
-    if(!t) return;
-    var key = t.dataset.pick;
-    var sel = document.getElementById('f-type');
-    sel.value = DATA[key].opt;
-    var budget = document.getElementById('f-budget');
-    budget.value = key === 'A' ? '25만 원 (라이트)' : (key === 'B' ? '50만 원 (스탠다드)' : '100만 원 (프리미엄)');
-    location.hash = '#contact';
-    setTimeout(function(){ document.getElementById('f-name').focus({preventScroll:true}); }, 420);
-  });
-
-  /* pricing buttons prefill */
-  document.querySelectorAll('[data-plan]').forEach(function(a){
-    a.addEventListener('click', function(){
-      var p = a.dataset.plan, sel = document.getElementById('f-type'), budget = document.getElementById('f-budget');
-      if(p.indexOf('라이트') === 0){ sel.value = DATA.A.opt; budget.value = '25만 원 (라이트)'; }
-      if(p.indexOf('스탠다드') === 0){ sel.value = DATA.B.opt; budget.value = '50만 원 (스탠다드)'; }
-      if(p.indexOf('프리미엄') === 0){ sel.value = DATA.D.opt; budget.value = '100만 원 (프리미엄)'; }
-    });
-  });
-
-  /* ---------- 필터 ---------- */
-  var filters = document.querySelectorAll('.filter');
-  var cards = document.querySelectorAll('.pcard');
-  filters.forEach(function(f){
-    f.addEventListener('click', function(){
-      filters.forEach(function(x){ x.setAttribute('aria-pressed', x === f ? 'true' : 'false'); });
-      var c = f.dataset.filter;
-      cards.forEach(function(card){
-        card.classList.toggle('hide', c !== 'all' && card.dataset.cat !== c);
-      });
-    });
-  });
-
-  /* ---------- FAQ ---------- */
-  document.querySelectorAll('.q > button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var panel = btn.nextElementSibling;
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      document.querySelectorAll('.q > button').forEach(function(b){
-        b.setAttribute('aria-expanded','false');
-        b.nextElementSibling.style.maxHeight = null;
-      });
-      if(!open){
-        btn.setAttribute('aria-expanded','true');
-        panel.style.maxHeight = panel.scrollHeight + 'px';
-      }
-    });
-  });
-
-  /* ---------- form ---------- */
-  var form = document.getElementById('inquiry');
-  var sent = document.getElementById('sent');
-  var sentText = document.getElementById('sentText');
-  var sentMail = document.getElementById('sentMail');
-  var lastBody = '';
-
-  function val(id){ return (document.getElementById(id).value || '').trim(); }
-
-  function compose(){
-    var lines = [
-      '홈메이커 무료 진단 신청',
-      '',
-      '성함: ' + val('f-name'),
-      '회사·매장: ' + (val('f-company') || '-'),
-      '연락처: ' + val('f-phone'),
-      '이메일: ' + (val('f-email') || '-'),
-      '관심 분야: ' + val('f-type'),
-      '예산: ' + (val('f-budget') || '미정'),
-      '',
-      '지금 상황:',
-      (val('f-msg') || '-'),
-      '',
-      '(페이지: ' + location.href + ')'
-    ];
-    return lines.join('\n');
-  }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var bad = [];
-    ['f-name','f-phone','f-type'].forEach(function(id){
-      var el = document.getElementById(id);
-      el.classList.toggle('err', !el.value.trim());
-      if(!el.value.trim()) bad.push(el);
-    });
-    var agree = document.getElementById('f-agree');
-    if(!agree.checked){ bad.push(agree); }
-    if(bad.length){ bad[0].focus(); return; }
-
-    lastBody = compose();
-    var subject = encodeURIComponent('[홈메이커] 무료 진단 신청 — ' + (val('f-company') || val('f-name')));
-    var href = 'mailto:dennis.kim@xentra.co.kr?subject=' + subject + '&body=' + encodeURIComponent(lastBody);
-    sentMail.href = href;
-    sentText.textContent = lastBody.replace(/\n/g, ' · ');
-    sent.classList.add('on');
-    window.location.href = href;
-  });
-
-  document.getElementById('copyBtn').addEventListener('click', function(){
-    var btn = this;
-    var done = function(){ btn.textContent = '복사되었습니다'; setTimeout(function(){ btn.textContent = '내용 복사'; }, 1800); };
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(lastBody).then(done, function(){
-        var ta = document.createElement('textarea'); ta.value = lastBody; document.body.appendChild(ta); ta.select();
-        try{ document.execCommand('copy'); done(); }catch(_){}
-        ta.remove();
-      });
-    } else {
-      var ta = document.createElement('textarea'); ta.value = lastBody; document.body.appendChild(ta); ta.select();
-      try{ document.execCommand('copy'); done(); }catch(_){}
-      ta.remove();
-    }
-  });
-})();
-</script>
+<script src="assets/homemaker.js" defer></script>
 </body>
 </html>
